@@ -165,6 +165,14 @@ If moving to another machine or a genuinely different repository, establish the 
 
 ## Latest session record
 
+### 2026-11-14 · Linguistics
+
+Published the rebuilt Linguistics project on `origin/main` in commit `226101dbca52d034b352b2d5c9c6674867a74a0b`. Its 369 files include 42 collected entries, 288 family notes, 32 categories, the project hub and protocol, the Luck illustration, the EdrawMind-compatible map and its exporter.
+
+Verified the project commit directly against GitHub’s main branch ID. The local Linguistics folder had no pending changes or untracked files. Shared Maps of Meaning resources, Obsidian settings and plugins, and vault trash stayed outside this project save.
+
+### Previous update: 2026-11-06
+
 **Date:** 2026-11-06.
 **Completed:** reconciled the vault scope and supporting resources; updated current folder names, references, and obsolete application configuration.
 **Publication status:** pushed the reviewed vault snapshot in commit `33d6bca` to `origin/main` on 2026-11-06. The snapshot includes the renamed mathematics project folder, the removal of the Linguistics notes and the old planning setup, and the updated archive inventory and Obsidian settings.
