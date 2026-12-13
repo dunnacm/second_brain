@@ -165,6 +165,10 @@ If moving to another machine or a genuinely different repository, establish the 
 
 ## Latest session record
 
+### 2026-12-12 · Branch Notes 1.1.1
+
+This commit records the tested Branch Notes 1.1.1 files, the saved graph in `.obsidian/plugins/branch-notes/data.json`, and the vault setting that enables Branch Notes alongside Juggl. The pre-install recovery point is `99b1843`.
+
 ### 2026-12-12 · Vault backup before installing Branch Notes
 
 GitHub’s `main` matched local commit `99b1843d31836edb4071a1ec515a08ed777a7f55` before the plugin installation. This recovery point includes the vault notes, tracked Obsidian settings and plugins, and the original Branch Notes 1.1.0 ZIP. The working tree was clean. Existing ignore rules continued to exclude local workspace state, sync-conflict copies, and generated backups.
