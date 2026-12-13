@@ -165,6 +165,10 @@ If moving to another machine or a genuinely different repository, establish the 
 
 ## Latest session record
 
+### 2026-12-12 · Vault backup before installing Branch Notes
+
+GitHub’s `main` matched local commit `99b1843d31836edb4071a1ec515a08ed777a7f55` before the plugin installation. This recovery point includes the vault notes, tracked Obsidian settings and plugins, and the original Branch Notes 1.1.0 ZIP. The working tree was clean. Existing ignore rules continued to exclude local workspace state, sync-conflict copies, and generated backups.
+
 ### 2026-11-14 · Linguistics
 
 Published the rebuilt Linguistics project on `origin/main` in commit `226101dbca52d034b352b2d5c9c6674867a74a0b`. Its 369 files include 42 collected entries, 288 family notes, 32 categories, the project hub and protocol, the Luck illustration, the EdrawMind-compatible map and its exporter.
