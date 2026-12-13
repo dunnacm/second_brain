@@ -6,6 +6,16 @@ entry_type: protocol
 
 Start by reading this protocol and opening the current `Linguistics/Entries/Flout.md` in source mode. Flout sets the visible layout, down to the indentation and emphasis of its examples. Compare `Linguistics/Family/Flouter.md` for the same layout on a dictionary-discovered relative. These two files and the rules below are the handoff for any assistant continuing the project.
 
+## Resuming in another chat
+
+The working vault is `second_brain`. Open `Linguistics/LINGUISTICS.md` for the project hub and `Linguistics/Categories.md` for the current Obsidian hierarchy. The EdrawMind files are in `C:\Users\dunnc\OneDrive\Desktop\mind_map\Academic\Linguistics`. Check the files there when resuming, since the user also edits maps in EdrawMind.
+
+| Work to resume | Starting file | Decision as of November 26, 2026 |
+| --- | --- | --- |
+| Standalone grammar map | `Conjunctions and prepositions.mm` | The two main branches are Prepositions and Conjunctions. Each word-list category opens directly to its words or expressions. Examples and finer distinctions belong in topic notes. Apply this throughout the map. For instance, *Addition and alternatives* opens to *and*, *or*, and *nor*. |
+| Proposed vocabulary reorganization | `Linguistics - proposed categories.emmx` and its FreeMind preview `Linguistics - proposed categories.mm` | Eight relationship categories and a Word classes and usage guide were prepared for review. Adoption in Obsidian is still the user's decision. Check the native EdrawMind copy for edits before revising the proposal. |
+| Current vocabulary project | `Linguistics/LINGUISTICS.md` in the vault and `Linguistics graph.mm` on the Desktop | The exported graph follows the live vault. Use the session-close procedure below to refresh it. The separate grammar map has its own contents and editing history. |
+
 ## Intake
 
 When an Inbox word or expression has no supplied origin, ask **“Where did you learn this word or expression?”** For a batch, ask which items share an origin. Use an origin already supplied. A book title and author are sufficient to start. A remembered section or phrase can help locate the passage. Keep the item in the Inbox until its origin is confirmed, or identify it as a personal comparison term when the user says so.
@@ -86,8 +96,8 @@ After saving the final notes of every Linguistics session, refresh the EdrawMind
 python "Linguistics/export_graph.py"
 ```
 
-The exporter writes the current hierarchy to `Linguistics/Linguistics graph.mm` in FreeMind format. It follows the hub, the ordered down links and the mnemonic links. Resolve user edits from a returned EdrawMind outline against the previous export and the live notes before refreshing the map. A shared note appears under each applicable parent. The exporter reads the generated file back and checks its topics and branches against the project before replacing the previous export.
+The exporter writes the current hierarchy in FreeMind format to C:\Users\dunnc\OneDrive\Desktop\mind_map\Academic\Linguistics\Linguistics graph.mm. Use this Desktop file for EdrawMind. It also refreshes the matching copy at Linguistics/Linguistics graph.mm so the export remains included in the Git history. It follows the hub, the ordered down links and the mnemonic links. Resolve user edits from a returned EdrawMind outline against the previous export and the live notes before refreshing the map. A shared note appears under each applicable parent. The exporter reads the generated file back and checks its topics and branches against the project before replacing the previous export.
 
 Check that the command succeeds. If it reports a broken link, circular branch or unreachable note, inspect the reported location and rerun after resolving it. If the intended placement requires the user's judgment, identify the affected note and report that the previous export is still in place.
 
-Provide the refreshed file in the session handoff. To use it, select **Import → FreeMind** in EdrawMind and choose **Linguistics graph.mm**. Make hierarchy changes in the vault so future exports include them.
+Verify that both copies match, and provide the refreshed Desktop file in the session handoff. To use it, select **Import → FreeMind** in EdrawMind and choose **Linguistics graph.mm**. Make hierarchy changes in the vault so future exports include them.

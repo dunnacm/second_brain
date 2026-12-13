@@ -53,6 +53,21 @@
         "/storage/emulated/0/Documents"
       ]
     },
+    "Linguistics": {
+      "icon": "lucide-languages"
+    },
+    "Linguistics/Categories": {
+      "icon": "🧭"
+    },
+    "Linguistics/Entries": {
+      "icon": "📖"
+    },
+    "Linguistics/Family": {
+      "icon": "🌿"
+    },
+    "Linguistics/Images": {
+      "icon": "🖼️"
+    },
     "MatheMagics": {
       "icon": "lucide-move-3d",
       "color": "yellow",

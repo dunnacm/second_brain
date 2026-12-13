@@ -8,7 +8,8 @@ import xml.etree.ElementTree as ET
 
 
 PROJECT = Path(__file__).resolve().parent
-OUTPUT = PROJECT / "Linguistics graph.mm"
+OUTPUT = Path(r"C:\Users\dunnc\OneDrive\Desktop\mind_map\Academic\Linguistics\Linguistics graph.mm")
+VAULT_COPY = PROJECT / OUTPUT.name
 COLORS = ("#345B79", "#775B8C", "#92622E", "#287169", "#714F60", "#51663E")
 LINK = re.compile(r"\[\[([^|#\]]+)(?:[|#][^\]]*)?\]\]")
 
@@ -71,24 +72,29 @@ def export():
         raise ValueError("Unreachable notes: " + ", ".join(str(p.relative_to(PROJECT)) for p in sorted(missing)))
     ET.indent(tree)
     data = ET.tostring(tree, encoding="utf-8", xml_declaration=True)
-    with NamedTemporaryFile(dir=PROJECT, suffix=".tmp", delete=False) as handle:
-        temporary = Path(handle.name)
-    try:
-        temporary.write_bytes(data)
-        saved = ET.parse(temporary).getroot()
+    def verify(topic, page):
+        children = topic.findall("node")
+        if topic.get("TEXT") != page.stem or len(children) != len(graph[page]):
+            raise ValueError(f"Export mismatch at {page.name}")
+        for child, expected in zip(children, graph[page]):
+            verify(child, expected)
 
-        def verify(topic, page):
-            children = topic.findall("node")
-            if topic.get("TEXT") != page.stem or len(children) != len(graph[page]):
-                raise ValueError(f"Export mismatch at {page.name}")
-            for child, expected in zip(children, graph[page]):
-                verify(child, expected)
-
-        verify(saved.find("node"), hub)
-        temporary.replace(OUTPUT)
-    finally:
-        temporary.unlink(missing_ok=True)
-    print(f"{OUTPUT.name}: verified {len(visited)} notes across {len(list(saved.iter('node')))} topics.")
+    saved = ET.fromstring(data)
+    verify(saved.find("node"), hub)
+    for destination in (OUTPUT, VAULT_COPY):
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        with NamedTemporaryFile(dir=destination.parent, suffix=".tmp", delete=False) as handle:
+            temporary = Path(handle.name)
+        try:
+            temporary.write_bytes(data)
+            verify(ET.parse(temporary).getroot().find("node"), hub)
+            temporary.replace(destination)
+        finally:
+            temporary.unlink(missing_ok=True)
+        if destination.read_bytes() != data:
+            raise ValueError(f"Export changed during verification: {destination}")
+    print(f"{OUTPUT}: verified {len(visited)} notes across {len(list(saved.iter('node')))} topics.")
+    print(f"Matching vault copy: {PROJECT.name}/{VAULT_COPY.name}")
 
 
 if __name__ == "__main__":

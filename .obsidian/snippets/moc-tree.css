@@ -52,3 +52,47 @@
   content: "–\00A0\00A0";
   font-size: 1em;
 }
+
+/* Expandable maps use disclosure arrows and indentation guides. */
+.moc-tree.moc-tree-collapsible ul {
+  list-style: none;
+  padding-inline-start: 1.25rem;
+  margin-inline-start: 0.35rem;
+  border-inline-start: 1px solid var(--background-modifier-border);
+}
+
+.moc-tree.moc-tree-collapsible > ul {
+  padding-inline-start: 0;
+  margin-inline-start: 0;
+  border: 0;
+}
+
+.moc-tree.moc-tree-collapsible li::marker {
+  content: "";
+}
+
+.moc-tree.moc-tree-collapsible li {
+  margin-block: 0.1rem;
+}
+
+.moc-tree.moc-tree-collapsible details {
+  margin: 0;
+}
+
+.moc-tree.moc-tree-collapsible summary {
+  cursor: pointer;
+  list-style: disclosure-closed inside;
+  padding-block: 0.15rem;
+}
+
+.moc-tree.moc-tree-collapsible details[open] > summary {
+  list-style-type: disclosure-open;
+}
+
+.moc-tree.moc-tree-collapsible summary::marker {
+  color: var(--text-muted);
+}
+
+.moc-tree.moc-tree-collapsible .moc-leaf {
+  padding-inline-start: 1.1rem;
+}
