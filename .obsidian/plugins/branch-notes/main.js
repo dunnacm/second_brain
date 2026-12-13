@@ -319,16 +319,33 @@ var Tree = class {
     this.view = layout(index, state);
     container.classList.add("bn-view");
     const bar = el(container, "div", "bar");
-    this.back = button(bar, "Previous tree", "back", () => {
+    bar.setAttribute("role", "group");
+    bar.setAttribute("aria-label", "Graph controls");
+    const nav = el(bar, "div", "nav");
+    this.back = button(nav, "Previous tree", "back", () => {
       const prev = this.previous.pop();
       if (prev) this.replace(this.index, prev);
     });
-    const home = button(bar, "Center the starting note", "tree", () => this.center());
+    const home = button(nav, "Center the starting note", "tree", () => this.center());
     home.classList.add("bn-root");
     this.rootLabel = el(home, "span", "label");
-    this.restoreHidden = button(bar, "Show hidden notes", "eye", () => this.restoreNotes());
-    this.resetPositions = button(bar, "Arrange unpinned notes", "arrange", () => this.tidy());
+    this.restoreHidden = button(nav, "Show hidden notes", "eye", () => this.restoreNotes());
+    this.resetPositions = button(nav, "Arrange unpinned notes", "arrange", () => this.tidy());
+    this.selectionBar = el(bar, "div", "selection");
+    this.selectionCount = el(this.selectionBar, "span", "selected-count");
+    this.selectionCount.setAttribute("role", "status");
+    const expand = button(this.selectionBar, "Expand selection (E)", "expand", () => this.command("e"));
+    el(expand, "span", "text", "Expand");
+    const options = button(this.selectionBar, "Selection actions", "more", () => this.menu(centerOf(options)));
+    button(this.selectionBar, "Clear selection", "close", () => this.setSelection([]));
+    const tools = el(bar, "div", "tools");
+    button(tools, "Center the starting note", "center", () => this.center());
+    button(tools, "Fit all notes", "fit", () => this.fit());
+    button(tools, "Zoom out", "minus", () => this.zoom(this.scale / 1.25));
+    this.zoomText = button(tools, "Reset to 100% zoom", null, () => this.zoom(1));
+    button(tools, "Zoom in", "plus", () => this.zoom(this.scale * 1.25));
     const search = button(bar, "Choose a starting note", "search", () => host.choose());
+    search.classList.add("bn-choose");
     el(search, "span", "text", "Choose note");
     this.stage = el(container, "div", "stage");
     this.stage.tabIndex = 0;
@@ -350,19 +367,6 @@ var Tree = class {
     this.noteCount = el(footer, "span", "count");
     this.noteCount.setAttribute("role", "status");
     this.info = el(footer, "span", "info");
-    this.selectionBar = el(footer, "div", "selection");
-    this.selectionCount = el(this.selectionBar, "span", "selected-count");
-    this.selectionCount.setAttribute("role", "status");
-    const expand = button(this.selectionBar, "Expand selection (E)", "expand", () => this.command("e"));
-    el(expand, "span", "text", "Expand");
-    const options = button(this.selectionBar, "Selection actions", "more", () => this.menu(centerOf(options)));
-    button(this.selectionBar, "Clear selection", "close", () => this.setSelection([]));
-    const tools = el(footer, "div", "tools");
-    button(tools, "Center the starting note", "center", () => this.center());
-    button(tools, "Fit all notes", "fit", () => this.fit());
-    button(tools, "Zoom out", "minus", () => this.zoom(this.scale / 1.25));
-    this.zoomText = button(tools, "Reset to 100% zoom", null, () => this.zoom(1));
-    button(tools, "Zoom in", "plus", () => this.zoom(this.scale * 1.25));
     this.bind();
     this.stopMigration = this.stage.onWindowMigrated((win) => this.bindWindow(win));
     this.update();
@@ -601,28 +605,26 @@ var Tree = class {
     if (this.state.hidden?.length) actions.push({ name: "Show hidden notes", icon: "eye", run: () => this.restoreNotes() });
     this.host.menu(point, actions, single?.note.path);
   }
-  chooseDot(path, additive) {
+  activateNode(path, additive) {
     const next = additive ? new Set(this.selected) : /* @__PURE__ */ new Set();
     if (next.has(path)) next.delete(path);
     else next.add(path);
     this.setSelection(next);
+    if (!additive) this.host.read(path);
   }
   makeCard(v) {
     const { note } = v;
     const card = el(this.deck, "div", "card");
     card.dataset.path = note.path;
     card.dataset.level = note.path === this.state.root ? "root" : v.y < 0 ? "up" : "down";
-    const dot = button(card, "Select " + note.title, null, (e) => {
-      const additive = e.ctrlKey || e.metaKey || e.shiftKey;
-      this.chooseDot(note.path, additive);
-      if (!additive && !import_obsidian.Platform.isMobile) this.host.read(note.path);
-    });
+    const activate = (e) => this.activateNode(note.path, e.ctrlKey || e.metaKey || e.shiftKey);
+    const dot = button(card, "Select " + note.title, null, activate);
     dot.classList.add("bn-dot");
     dot.title = note.path + " \xB7 " + note.up.length + " incoming \xB7 " + note.down.length + " outgoing";
     dot.ondblclick = () => this.expand([note.path], BOTH, true);
     if (this.pinned.has(note.path)) icon(el(card, "span", "pinned"), "pin");
     const head = el(card, "div", "head");
-    const open = button(head, "Open " + note.path, null, () => this.host.read(note.path));
+    const open = button(head, "Open " + note.path, null, activate);
     open.classList.add("bn-name");
     el(open, "span", "label", note.title);
     const more = button(head, "Actions for " + note.title, "more", () => this.menu(centerOf(more), note.path));
@@ -923,6 +925,7 @@ var Tree = class {
         stage.focus({ preventScroll: true });
       } else if (!g.moved && e.type === "pointerup" && e.button === 0 && !this.suppressClick) {
         if (this.scale < 0.38) {
+          if (g.path) this.activateNode(g.path, g.additive);
           this.camera = this.world(g.origin);
           this.zoom(0.85);
         } else if (g.kind === "box" && !g.additive) this.setSelection([]);
@@ -1024,6 +1027,8 @@ var TreeView = class extends import_obsidian.ItemView {
   constructor(leaf, plugin) {
     super(leaf);
     this.plugin = plugin;
+    this.reading = Promise.resolve();
+    this.readRequest = 0;
     this.scope = new import_obsidian.Scope(this.app.scope);
     this.scope.register([], "Escape", () => {
       if (this.tree?.clearSelection()) return false;
@@ -1038,12 +1043,19 @@ var TreeView = class extends import_obsidian.ItemView {
   getIcon() {
     return "network";
   }
+  getState() {
+    return this.readerId ? { readerId: this.readerId } : {};
+  }
+  async setState(state, result) {
+    this.readerId = typeof state?.readerId === "string" ? state.readerId : undefined;
+    await super.setState(state, result);
+  }
   async onOpen() {
     const start = this.plugin.startFor(this.leaf);
     this.tree = new Tree(this.contentEl, links(this.app), start, {
       choose: () => new PickNote(this.app, (path) => this.go(path)).open(),
       openWindow: (path) => void this.plugin.openWindow(path),
-      read: (path) => this.plugin.readNote(path, this.leaf),
+      read: (path) => this.readNote(path),
       save: (state) => this.plugin.remember(state),
       menu: (point, actions, path) => {
         const menu = new import_obsidian.Menu();
@@ -1087,21 +1099,12 @@ var TreeView = class extends import_obsidian.ItemView {
     this.tree.select(path);
   }
   async onClose() {
+    ++this.readRequest;
     clearTimeout(this.timer);
     this.tree?.destroy();
     this.tree = void 0;
   }
-};
-var BranchNotes = class extends import_obsidian.Plugin {
-  constructor() {
-    super(...arguments);
-    this.last = null;
-    this.saving = Promise.resolve();
-    this.reading = Promise.resolve();
-    this.readRequest = 0;
-    this.launches = /* @__PURE__ */ new WeakMap();
-  }
-  readNote(path, graphLeaf) {
+  readNote(path) {
     const request = ++this.readRequest;
     this.reading = this.reading.then(async () => {
       if (request !== this.readRequest) return;
@@ -1111,22 +1114,33 @@ var BranchNotes = class extends import_obsidian.Plugin {
         return;
       }
       const workspace = this.app.workspace;
-      if (import_obsidian.Platform.isMobile) {
-        await workspace.getLeaf("tab").openFile(file);
-        return;
-      }
-      const storageKey = "branch-notes:reader-leaf";
-      const id = this.app.loadLocalStorage(storageKey);
-      let reader = id ? workspace.getLeafById(id) : null;
-      if (!reader || reader.getContainer() === workspace.rootSplit ||
-          reader.getContainer() === graphLeaf.getContainer() || reader.getViewState().pinned ||
+      const group = this.leaf.parent;
+      const siblings = group.parent?.direction === "vertical" ? group.parent.children : [];
+      const index = siblings.indexOf(group);
+      const neighbors = [siblings[index - 1], siblings[index + 1]];
+      let reader = this.readerId ? workspace.getLeafById(this.readerId) : null;
+      if (!reader || !neighbors.includes(reader.parent) || reader.getViewState().pinned ||
           !["markdown", "empty"].includes(reader.getViewState().type)) {
-        reader = workspace.openPopoutLeaf();
-        this.app.saveLocalStorage(storageKey, reader.id);
+        const adjacent = neighbors.find(tabs =>
+          tabs?.type === "tabs" && tabs.children.some(leaf =>
+            ["markdown", "empty"].includes(leaf.getViewState().type)));
+        reader = adjacent
+          ? workspace.createLeafInParent(adjacent, adjacent.children.length)
+          : workspace.createLeafBySplit(this.leaf, "vertical", true);
+        this.readerId = reader.id;
+        workspace.requestSaveLayout();
       }
       await reader.openFile(file, { active: false, state: { mode: "preview" } });
       if (!reader.view.containerEl.isShown()) await workspace.revealLeaf(reader);
-    }).catch(() => new import_obsidian.Notice("Could not show the note in its reading window."));
+    }).catch(() => new import_obsidian.Notice("Could not show the note beside the graph."));
+  }
+};
+var BranchNotes = class extends import_obsidian.Plugin {
+  constructor() {
+    super(...arguments);
+    this.last = null;
+    this.saving = Promise.resolve();
+    this.launches = /* @__PURE__ */ new WeakMap();
   }
   startFor(leaf) {
     const path = this.launches.get(leaf);
