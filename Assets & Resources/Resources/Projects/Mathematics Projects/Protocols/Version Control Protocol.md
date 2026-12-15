@@ -165,6 +165,14 @@ If moving to another machine or a genuinely different repository, establish the 
 
 ## Latest session record
 
+### 2026-12-14 · Vault cleanup and New Juggl
+
+Pushed the reviewed vault changes to `origin/main` in commit `a30e37e5c10cf58d561ee6228a4103e5f4e1a78f`. GitHub’s live branch, local `main` and `origin/main` matched after the upload. The working tree was clean.
+
+The snapshot includes New Juggl and its saved graph, removal of the original Juggl plugin, and the setting that disables AI image analyzer. Git recognized the geometry draft and vocabulary review Canvas as unchanged files at new paths. The remaining calculus note in Geometry matches the former copy in Real Analysis.
+
+The three relocated EdrawMind files now live in OneDrive. Future Linguistics exports go only to OneDrive. The previous vault snapshot at `fa37433` retains the earlier map copies in Git history.
+
 ### 2026-12-12 · Branch Notes 1.1.1
 
 This commit records the tested Branch Notes 1.1.1 files, the saved graph in `.obsidian/plugins/branch-notes/data.json`, and the vault setting that enables Branch Notes alongside Juggl. The pre-install recovery point is `99b1843`.
