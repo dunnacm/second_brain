@@ -9,7 +9,8 @@
   --bn-tip:#a8b9d5;
   --bn-dot:#aab6cc;
   --bn-hot:#ff975e;
-  --bn-hot-ink:#ffaf82;
+  --bn-parent:#4ba6ab;
+  --bn-reciprocal:#d8c7e4;
   --bn-active: #a594ff;
   --bn-link: #75c6fc;
   --bn-back: #66dcc2;
@@ -27,7 +28,8 @@
   --bn-tip:#637083;
   --bn-dot:#717887;
   --bn-hot:#e87334;
-  --bn-hot-ink:#ad4616;
+  --bn-parent:#246b70;
+  --bn-reciprocal-rim:#9167aa;
   --bn-active:#7551dc;
   --bn-link:#226aa4;
   --bn-back:#097367;
@@ -136,10 +138,10 @@
   pointer-events:none;
 }
 .bn-card[data-level=root] {--bn-mark:var(--bn-active);}
-.bn-card[data-trace=source] {--bn-mark:var(--bn-hot);--bn-title:var(--bn-hot-ink);}
-.bn-card[data-trace=target] {--bn-mark:var(--bn-hot);}
 .bn-card.bn-selected {--bn-mark:var(--bn-active);--bn-title:var(--bn-accent-text);}
-.bn-card.bn-selected[data-trace=source] {--bn-mark:var(--bn-hot);}
+.bn-card[data-trace=source], .bn-card[data-trace=child] {--bn-mark:var(--bn-hot);}
+.bn-card[data-trace=parent] {--bn-mark:var(--bn-parent);}
+.bn-card[data-trace=reciprocal] {--bn-mark:var(--bn-reciprocal);}
 .bn-view .bn-card button.bn-dot, .bn-view .bn-card button.bn-dot:not(:disabled):hover {
   position:absolute;
   border-radius:50%;
@@ -160,14 +162,9 @@
   pointer-events:none;
 }
 .bn-card[data-level=root] .bn-dot::after {box-shadow:0 0 0 4px color-mix(in srgb,var(--bn-mark) 14%,transparent);}
-.bn-card[data-trace=target] .bn-dot::after {
-  border:2px solid var(--bn-hot);
-  background:color-mix(in srgb,var(--bn-paper) 70%,transparent);
-}
+.bn-card[data-trace=reciprocal] .bn-dot::after {border:1.5px solid var(--bn-reciprocal-rim,transparent);}
 .bn-card[data-trace=source] .bn-dot::after {box-shadow:0 0 0 5px color-mix(in srgb,var(--bn-hot) 16%,transparent);}
 .bn-card.bn-selected .bn-dot::after {
-  border:0;
-  background:none;
   box-shadow:0 0 0 2px var(--bn-paper),0 0 0 4px var(--bn-active);
 }
 .bn-card.bn-selected .bn-dot::before {
@@ -177,6 +174,7 @@
   border-width:0 2.25px 2.25px 0;
   transform:rotate(45deg);
 }
+.theme-light .bn-card.bn-selected[data-trace=reciprocal] .bn-dot::before {border-color:var(--bn-reciprocal-rim);}
 .bn-view .bn-pinned {position:absolute;top:-8px;right:calc(50% + 21px);color:var(--bn-active);}
 .bn-view .bn-pinned svg {width:15px;height:15px;}
 .bn-head {display:flex;align-items:center;justify-content:center;width:100%;margin-top:15px;}

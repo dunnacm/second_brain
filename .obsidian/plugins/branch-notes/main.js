@@ -215,10 +215,29 @@ function arrange(state) {
 function inside(p, a, b) {
   return p.x >= Math.min(a.x, b.x) && p.x <= Math.max(a.x, b.x) && p.y >= Math.min(a.y, b.y) && p.y <= Math.max(a.y, b.y);
 }
-function arrow(a, b, scale, secondary) {
+function arrowhead(node, ux, uy, r, size) {
+  const tip = { x: node.x - ux * r, y: node.y - uy * r };
+  const base = { x: tip.x - ux * size, y: tip.y - uy * size };
+  const wing = (side) => ({ x: base.x - side * uy * size * 0.49, y: base.y + side * ux * size * 0.49 });
+  return { tip, base, left: wing(1), right: wing(-1) };
+}
+function arrow(a, b, scale, secondary, reciprocal = false) {
   const dx = b.x - a.x, dy = b.y - a.y, dist = Math.hypot(dx, dy);
   const r = RADIUS + 3;
   if (dist <= 2 * r) return null;
+  if (reciprocal) {
+    // A shared curve keeps both tips clear of the labels below each circle.
+    const vertical = Math.abs(dx) < 65 && Math.abs(dy) > Math.abs(dx);
+    const reach = vertical ? -118 : dx * 0.45;
+    const lift = vertical ? 0 : clamp(Math.abs(reach) * 0.38, 36, 72);
+    const other = vertical ? reach : -reach;
+    const arc = [{ x: a.x + reach, y: a.y - lift }, { x: b.x + other, y: b.y - lift }];
+    const length = Math.hypot(reach, lift);
+    const size = Math.min(Math.max(11, 6 / scale), (dist - 2 * r) * 0.4, length * 0.65);
+    const reverse = arrowhead(a, -reach / length, lift / length, r, size);
+    const head = arrowhead(b, -other / length, lift / length, r, size);
+    return { start: reverse.base, arc, reverse, ...head };
+  }
   let ux = dx / dist, uy = dy / dist;
   let start = { x: a.x + ux * r, y: a.y + uy * r };
   let arc;
@@ -237,11 +256,46 @@ function arrow(a, b, scale, secondary) {
     ux = (b.x - end.x) / length;
     uy = (b.y - end.y) / length;
   }
-  const tip = { x: b.x - ux * r, y: b.y - uy * r };
   const size = Math.min(arc ? Infinity : (dist - 2 * r) * 0.7, Math.max(11, 6 / scale));
-  const base = { x: tip.x - ux * size, y: tip.y - uy * size };
-  const wing = (side) => ({ x: base.x - side * uy * size * 0.49, y: base.y + side * ux * size * 0.49 });
-  return { start, arc, tip, base, left: wing(1), right: wing(-1) };
+  return { start, arc, ...arrowhead(b, ux, uy, r, size) };
+}
+function spaceIncoming(focus, neighbors, scale) {
+  // Orient shared curves toward the hovered circle so all arriving tips can
+  // be spaced together. The labels below it and the menu on its right stay clear.
+  const arrivals = [];
+  for (const n of neighbors.values()) {
+    if (!(n.mask & UP)) continue;
+    const { source, target, secondary } = n.edge;
+    const from = source === focus ? target : source;
+    n.line = arrow(from, focus, scale, secondary, n.mask === BOTH);
+    if (!n.line) continue;
+    const { tip } = n.line;
+    arrivals.push({ line: n.line, angle: Math.atan2(tip.x - focus.x, focus.y - tip.y) });
+  }
+  if (!arrivals.length) return;
+  arrivals.sort((a, b) => a.angle - b.angle);
+  const left = -Math.PI / 2, right = Math.PI / 2 - 0.28;
+  const gap = Math.min(0.58, (right - left) / Math.max(1, arrivals.length - 1));
+  // Average the two sweeps so collisions move both tips, leaving isolated ones alone.
+  let next = left;
+  for (let i = 0; i < arrivals.length; i++) {
+    const item = arrivals[i];
+    item.forward = clamp(item.angle, next, right - gap * (arrivals.length - 1 - i));
+    next = item.forward + gap;
+  }
+  next = right;
+  for (let i = arrivals.length - 1; i >= 0; i--) {
+    const { line, angle, forward } = arrivals[i];
+    const backward = clamp(angle, left + gap * i, next);
+    next = backward - gap;
+    const adjusted = (forward + backward) / 2;
+    if (Math.abs(adjusted - angle) < 1e-6) continue;
+    const ux = -Math.sin(adjusted), uy = Math.cos(adjusted);
+    const size = Math.hypot(line.tip.x - line.base.x, line.tip.y - line.base.y);
+    Object.assign(line, arrowhead(focus, ux, uy, RADIUS + 3, size));
+    const bend = Math.min(64, Math.hypot(line.start.x - line.base.x, line.start.y - line.base.y) / 3);
+    line.arc = [line.arc?.[0] ?? line.start, { x: line.base.x - ux * bend, y: line.base.y - uy * bend }];
+  }
 }
 
 // src/tree.ts
@@ -684,49 +738,77 @@ var Tree = class {
     const neutral = color("edge"), active = color("active"), ink = color("ink");
     const orange = color("hot"), dot = color("dot"), tip = color("tip");
     const source = this.traced;
-    const neighbors = /* @__PURE__ */ new Set();
+    const neighbors = new Map();
+    const roles = ["", "parent", "child", "reciprocal"];
+    const colors = { source: orange, child: orange, parent: color("parent"), reciprocal: color("reciprocal") };
+    const rim = color("reciprocal-rim");
     const shown = /* @__PURE__ */ new Set();
     const selected = this.selected;
-    const hovered = [];
-    const paint = (edge, lit) => {
+    const drawHead = (head) => {
+      ctx.moveTo(head.left.x, head.left.y);
+      ctx.lineTo(head.tip.x, head.tip.y);
+      ctx.lineTo(head.right.x, head.right.y);
+      ctx.closePath();
+    };
+    const paint = (edge, role, line) => {
       const { source: a, target: b } = edge;
-      if (Math.min(a.y, b.y) > bottom + 64 || Math.max(a.y, b.y) < top || Math.min(a.x, b.x) > right + 118 || Math.max(a.x, b.x) < left - 118) return;
-      const line = arrow(a, b, scale, edge.secondary);
+      if (Math.min(a.y, b.y) > bottom + 82 || Math.max(a.y, b.y) < top || Math.min(a.x, b.x) > right + 118 || Math.max(a.x, b.x) < left - 118) return;
+      if (line === void 0) line = arrow(a, b, scale, edge.secondary);
       if (!line) return;
       const { start, arc, base } = line;
-      ctx.strokeStyle = lit ? orange : neutral;
-      ctx.fillStyle = lit ? orange : tip;
-      ctx.globalAlpha = source && !lit ? 0.48 : 1;
-      ctx.lineWidth = Math.max(lit ? 3.2 : 1.65, (lit ? 1.35 : 0.6) / scale);
+      const highlight = colors[role];
+      const width = highlight ? Math.max(3.2, 1.35 / scale) : Math.max(1.65, 0.6 / scale);
       ctx.beginPath();
       ctx.moveTo(start.x, start.y);
       if (arc) ctx.bezierCurveTo(arc[0].x, arc[0].y, arc[1].x, arc[1].y, base.x, base.y);
       else ctx.lineTo(base.x, base.y);
+      if (line.reverse && rim) {
+        ctx.strokeStyle = rim;
+        ctx.lineWidth = width + 1.8 / scale;
+        ctx.stroke();
+      }
+      ctx.strokeStyle = highlight || neutral;
+      ctx.lineWidth = width;
       ctx.stroke();
       ctx.beginPath();
-      ctx.moveTo(line.tip.x, line.tip.y);
-      ctx.lineTo(line.left.x, line.left.y);
-      ctx.lineTo(line.right.x, line.right.y);
-      ctx.closePath();
+      drawHead(line);
+      if (line.reverse) drawHead(line.reverse);
+      if (line.reverse && rim) {
+        ctx.strokeStyle = rim;
+        ctx.lineWidth = 1.8 / scale;
+        ctx.stroke();
+      }
+      ctx.fillStyle = highlight || tip;
       ctx.fill();
     };
+    // Only the directed edges determine the role, even after dragging or re-layout.
     for (const edge of view.edges) {
       const a = edge.source.note.path, b = edge.target.note.path;
-      if (source === a || source === b) {
-        neighbors.add(source === a ? b : a);
-        hovered.push(edge);
-      } else paint(edge, false);
+      if (source !== a && source !== b) {
+        paint(edge);
+        continue;
+      }
+      const path = source === a ? b : a;
+      const direction = source === a ? DOWN : UP;
+      const neighbor = neighbors.get(path);
+      if (neighbor) neighbor.mask |= direction;
+      else neighbors.set(path, { edge, mask: direction });
     }
-    for (const edge of hovered) paint(edge, true);
-    ctx.globalAlpha = 1;
+    if (neighbors.size) spaceIncoming(view.nodes.get(source), neighbors, scale);
+    for (const { edge, mask, line } of neighbors.values()) paint(edge, roles[mask], line);
     for (const [path, v] of view.nodes) {
       if (v.x < left || v.x > right || v.y < top || v.y > bottom) continue;
-      const role = path === source ? "source" : neighbors.has(path) ? "target" : "";
+      const role = path === source ? "source" : roles[neighbors.get(path)?.mask || 0];
       if (outline) {
         ctx.beginPath();
         ctx.arc(v.x, v.y, Math.max(RADIUS, 1 / scale), 0, Math.PI * 2);
-        ctx.fillStyle = role ? orange : selected.has(path) ? active : dot;
+        ctx.fillStyle = colors[role] || (selected.has(path) ? active : dot);
         ctx.fill();
+        if (role === "reciprocal" && rim) {
+          ctx.strokeStyle = rim;
+          ctx.lineWidth = 1 / scale;
+          ctx.stroke();
+        }
         if (selected.has(path)) {
           ctx.strokeStyle = active;
           ctx.lineWidth = 1.5 / scale;
