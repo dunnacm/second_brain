@@ -1,6 +1,6 @@
 ---
 down:
-  - "[[Unit circle vs unit hyperbola]]"
+  - "[[MatheMagics/Geometry/Hyperbolic/Pending/Unit circle vs unit hyperbola]]"
   - "[[Primary (hyperbolic) 1]]"
   - "[[Primary's reciprocal (hyperbolic) 1]]"
 tags:

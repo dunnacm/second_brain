@@ -2,10 +2,10 @@
   "customOrder": {
     "/": {
       "children": [
-        "Vocabulary-by-Meaning-Review.canvas",
+        "Branch-Notes-1.1.0.zip",
+        "Branch-Notes-1.1.1.zip",
         "README.md",
         "Untitled.md",
-        "Unit circle vs unit hyperbola.md",
         "MatheMagics",
         "Linguistics",
         "Books",
@@ -278,9 +278,7 @@
     "Assets & Resources/Resources/Projects/Mathematics Projects/Node visualization": {
       "children": [
         "Assets & Resources/Resources/Projects/Mathematics Projects/Node visualization/Logic & Set Theory Outline.md",
-        "Assets & Resources/Resources/Projects/Mathematics Projects/Node visualization/Obsidian to EdrawMind",
-        "Assets & Resources/Resources/Projects/Mathematics Projects/Node visualization/Logic - Linked Map.emmx",
-        "Assets & Resources/Resources/Projects/Mathematics Projects/Node visualization/Logic - Linked Map.mm"
+        "Assets & Resources/Resources/Projects/Mathematics Projects/Node visualization/Obsidian to EdrawMind"
       ],
       "sortOrder": "custom"
     },
@@ -333,8 +331,8 @@
     },
     "Linguistics": {
       "children": [
+        "Linguistics/Vocabulary-by-Meaning-Review.canvas",
         "Linguistics/export_graph.py",
-        "Linguistics/Linguistics graph.mm",
         "Linguistics/LINGUISTICS.md",
         "Linguistics/Linguistics Protocol.md",
         "Linguistics/Categories.md",
@@ -865,6 +863,7 @@
     },
     "MatheMagics/Geometry/Hyperbolic/Pending": {
       "children": [
+        "MatheMagics/Geometry/Hyperbolic/Pending/Unit circle vs unit hyperbola.md",
         "MatheMagics/Geometry/Hyperbolic/Pending/Fundamentals (hyperbolic).md",
         "MatheMagics/Geometry/Hyperbolic/Pending/Hyperbolic geometry.md"
       ],
@@ -1192,7 +1191,6 @@
     "MatheMagics/Real Analysis/Calculus/Lists": {
       "children": [
         "MatheMagics/Real Analysis/Calculus/Lists/Summary (calculus) 1.md",
-        "MatheMagics/Real Analysis/Calculus/Lists/Calculus on hyperbolic functions.md",
         "MatheMagics/Real Analysis/Calculus/Lists/Lists (Calculus).md",
         "MatheMagics/Real Analysis/Calculus/Lists/Integrals (hyperbolic).md",
         "MatheMagics/Real Analysis/Calculus/Lists/Derivatives (hyperbolic).md",

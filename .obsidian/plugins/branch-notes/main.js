@@ -424,7 +424,7 @@ var Tree = class {
     this.traced = "";
     const { nodes, edges } = this.view;
     this.empty.hidden = !!this.index.get(this.state.root);
-    this.rootLabel.textContent = this.index.get(this.state.root)?.title || "Branch Notes";
+    this.rootLabel.textContent = this.index.get(this.state.root)?.title || "New Juggl";
     this.noteCount.textContent = nodes.size.toLocaleString() + (nodes.size === 1 ? " note" : " notes") + " \xB7 " + edges.length.toLocaleString() + (edges.length === 1 ? " link" : " links");
     this.pinned = new Set(this.state.pinned);
     const hidden = this.state.hidden?.length ?? 0;
@@ -576,34 +576,32 @@ var Tree = class {
     const paths2 = [...this.selected];
     const actions = [];
     const add = (key, name, icon2) => actions.push({ key: key.toUpperCase(), name, icon: icon2, run: () => this.command(key, paths2) });
-    if (paths2.length) {
-      add("e", "Expand selection", "expand");
-      const target = path ?? (paths2.length === 1 ? paths2[0] : void 0);
-      if (target) actions.push({ name: "Open in new Juggl window", icon: "external-link", run: () => this.host.openWindow(target) });
-      add("c", "Collapse selection", "shrink");
-      add("h", "Hide selection", "eye-off");
+    if (path) {
+      if (paths2.length === 1 && path !== this.state.root) {
+        actions.push({ name: "Start here", icon: "network", run: () => this.select(path) });
+      }
+      actions.push({ name: "Open graph in new window", icon: "external-link", run: () => this.host.openWindow(path) });
+    } else {
+      add("a", "Select all", "square-dashed");
+      add("i", "Invert selection", "flip-horizontal");
+      if (paths2.length) {
+        add("n", "Select neighbors", "network");
+        add("f", "Fit selection", "scan");
+      }
     }
-    add("a", "Select all", "square-dashed");
-    add("i", "Invert selection", "flip-horizontal");
     if (paths2.length) {
-      add("n", "Select neighbors", "network");
+      const nodes = this.vertices(paths2);
+      const canExpand = nodes.some(({ note, mask }) =>
+        (note.down.length && !(mask & DOWN)) || (note.up.length && !(mask & UP)));
+      const canCollapse = nodes.some(({ note, mask }) =>
+        (note.down.length && (mask & DOWN)) || (note.up.length && (mask & UP)));
+      if (path && canExpand) add("e", "Expand selection", "expand");
+      if (canCollapse) add("c", "Collapse selection", "shrink");
       if (paths2.some((p) => !this.pinned.has(p))) add("p", "Pin selection", "pin");
       if (paths2.some((p) => this.pinned.has(p))) add("u", "Unpin selection", "pin-off");
-      add("f", "Fit selection", "scan");
+      add("h", "Hide selection", "eye-off");
     }
-    const single = paths2.length === 1 ? this.view.nodes.get(paths2[0]) : void 0;
-    if (single) {
-      const { note, mask } = single;
-      for (const [dir, targets, name, glyph] of [[DOWN, note.down, "outgoing links", "arrow-down"], [UP, note.up, "backlinks", "arrow-up"]]) {
-        if (!targets.length) continue;
-        const open = !(mask & dir);
-        actions.push({ name: (open ? "Expand " : "Collapse ") + name + " (" + targets.length + ")", icon: glyph, run: () => this.expand(paths2, dir, open) });
-      }
-      actions.push({ name: "Open note", icon: "file-text", run: () => this.host.read(note.path) });
-      if (note.path !== this.state.root) actions.push({ name: "Start here", icon: "network", run: () => this.select(note.path) });
-    }
-    if (this.state.hidden?.length) actions.push({ name: "Show hidden notes", icon: "eye", run: () => this.restoreNotes() });
-    this.host.menu(point, actions, single?.note.path);
+    this.host.menu(point, actions);
   }
   activateNode(path, additive) {
     const next = additive ? new Set(this.selected) : /* @__PURE__ */ new Set();
@@ -1035,7 +1033,7 @@ var TreeView = class extends import_obsidian.ItemView {
     });
   }
   getDisplayText() {
-    return "Branch Notes";
+    return this.plugin.manifest.name;
   }
   getViewType() {
     return VIEW;
@@ -1057,16 +1055,11 @@ var TreeView = class extends import_obsidian.ItemView {
       openWindow: (path) => void this.plugin.openWindow(path),
       read: (path) => this.readNote(path),
       save: (state) => this.plugin.remember(state),
-      menu: (point, actions, path) => {
+      menu: (point, actions) => {
         const menu = new import_obsidian.Menu();
         for (const action of actions) {
           const title = action.key ? action.name + " (" + action.key + ")" : action.name;
           menu.addItem((item) => item.setIcon(action.icon).setTitle(title).onClick(action.run));
-        }
-        const file = path && this.app.vault.getAbstractFileByPath(path);
-        if (file instanceof import_obsidian.TFile) {
-          menu.addSeparator();
-          this.app.workspace.trigger("file-menu", menu, file, VIEW, this.leaf);
         }
         menu.showAtPosition(point, this.contentEl.ownerDocument);
       }
@@ -1164,32 +1157,29 @@ var BranchNotes = class extends import_obsidian.Plugin {
       }
       if (import_obsidian.Platform.isMobile) new import_obsidian.Notice("Opened in a new tab. Separate windows require Obsidian Desktop.");
     } catch {
-      new import_obsidian.Notice("Could not open a new Juggl window.");
+      new import_obsidian.Notice("Could not open a new graph window.");
     }
   }
   remember(state) {
     this.last = state;
     this.saving = this.saving.then(() => this.saveData(state)).catch(() => {
-      new import_obsidian.Notice("Branch Notes could not save your open branches.");
+      new import_obsidian.Notice("New Juggl could not save your open branches.");
     });
   }
   async onload() {
     this.last = restore(await this.loadData());
     this.registerView(VIEW, (leaf) => new TreeView(leaf, this));
-    this.addRibbonIcon("network", "Open Branch Notes", () => void this.show(this.app.workspace.getActiveFile()));
+    this.addRibbonIcon("network", "Open New Juggl", () => void this.show(this.app.workspace.getActiveFile()));
     this.addCommand({ id: "open-tree", name: "Open hierarchy for current note", callback: () => void this.show(this.app.workspace.getActiveFile()) });
     this.addCommand({ id: "resume-tree", name: "Resume last hierarchy", callback: () => void this.show(null) });
     this.addCommand({ id: "choose-note", name: "Choose starting note", callback: () => {
       new PickNote(this.app, (path) => void this.show(this.app.vault.getFileByPath(path))).open();
     } });
     const menus = /* @__PURE__ */ new WeakSet();
-    const openMenu = (menu, file, source) => {
+    const openMenu = (menu, file) => {
       if (!(file instanceof import_obsidian.TFile) || file.extension.toLowerCase() !== "md" || menus.has(menu)) return;
       menus.add(menu);
-      const plugins = this.app.plugins;
-      const original = plugins?.getPlugin?.("juggl");
-      const title = source === "my-context-menu" ? "Open in Branch Notes" : original ? "Open Juggl (Branch Notes)" : "Open Juggl";
-      menu.addItem((item) => item.setTitle(title).setIcon("network").onClick(() => void this.show(file)));
+      menu.addItem((item) => item.setTitle("Open New Juggl").setIcon("network").onClick(() => void this.show(file)));
     };
     this.registerEvent(this.app.workspace.on("file-menu", openMenu));
     this.registerEvent(this.app.workspace.on("editor-menu", (menu, _editor, info) => openMenu(menu, info.file)));

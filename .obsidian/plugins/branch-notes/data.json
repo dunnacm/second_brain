@@ -1,41 +1,49 @@
 {
-  "root": "MatheMagics/Real Analysis/Calculus/CALCULUS.md",
+  "root": "MatheMagics/μαθηματικά.md",
   "expanded": [
     [
-      "MatheMagics/Real Analysis/Calculus/CALCULUS.md",
+      "MatheMagics/μαθηματικά.md",
       3
     ],
     [
-      "MatheMagics/Real Analysis/Calculus/Lists/Lists (Calculus).md",
-      3
+      "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Elementary functions.md",
+      2
     ],
     [
-      "MatheMagics/Real Analysis/REAL ANALYSIS.md",
-      3
+      "MatheMagics/Logic & Set Theory/LOGIC.md",
+      2
     ],
     [
-      "MatheMagics/Geometry/Hyperbolic/Calculus on hyperbolic functions.md",
-      3
+      "MatheMagics/Logic & Set Theory/Constituent parts (Logic).md",
+      2
     ],
     [
-      "MatheMagics/Real Analysis/Calculus/Lists/Derivatives (list).md",
-      3
+      "MatheMagics/Logic & Set Theory/(Syntactics) or (Syntax).md",
+      2
     ],
     [
-      "MatheMagics/Real Analysis/Calculus/Lists/Integrals (list).md",
-      3
+      "MatheMagics/Logic & Set Theory/Constituent parts (syntax).md",
+      2
     ],
     [
-      "MatheMagics/Real Analysis/Calculus/Lists/Summary (calculus) 1.md",
-      3
+      "MatheMagics/Logic & Set Theory/Syntactic reasoning.md",
+      2
+    ],
+    [
+      "MatheMagics/Logic & Set Theory/Syntactic validity.md",
+      2
+    ],
+    [
+      "MatheMagics/Logic & Set Theory/Inputs (syntactic validity).md",
+      2
+    ],
+    [
+      "MatheMagics/Logic & Set Theory/Output (syntactic validity).md",
+      2
+    ],
+    [
+      "MatheMagics/Logic & Set Theory/Replacement.md",
+      2
     ]
-  ],
-  "positions": [
-    [
-      "MatheMagics/Real Analysis/Calculus/Lists/Summary (calculus) 1.md",
-      444.2857644217355,
-      642.1071804591588
-    ]
-  ],
-  "pinned": []
+  ]
 }

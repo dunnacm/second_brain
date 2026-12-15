@@ -9,7 +9,6 @@ import xml.etree.ElementTree as ET
 
 PROJECT = Path(__file__).resolve().parent
 OUTPUT = Path(r"C:\Users\dunnc\OneDrive\Desktop\mind_map\Academic\Linguistics\Linguistics graph.mm")
-VAULT_COPY = PROJECT / OUTPUT.name
 COLORS = ("#345B79", "#775B8C", "#92622E", "#287169", "#714F60", "#51663E")
 LINK = re.compile(r"\[\[([^|#\]]+)(?:[|#][^\]]*)?\]\]")
 
@@ -81,20 +80,18 @@ def export():
 
     saved = ET.fromstring(data)
     verify(saved.find("node"), hub)
-    for destination in (OUTPUT, VAULT_COPY):
-        destination.parent.mkdir(parents=True, exist_ok=True)
-        with NamedTemporaryFile(dir=destination.parent, suffix=".tmp", delete=False) as handle:
-            temporary = Path(handle.name)
-        try:
-            temporary.write_bytes(data)
-            verify(ET.parse(temporary).getroot().find("node"), hub)
-            temporary.replace(destination)
-        finally:
-            temporary.unlink(missing_ok=True)
-        if destination.read_bytes() != data:
-            raise ValueError(f"Export changed during verification: {destination}")
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    with NamedTemporaryFile(dir=OUTPUT.parent, suffix=".tmp", delete=False) as handle:
+        temporary = Path(handle.name)
+    try:
+        temporary.write_bytes(data)
+        verify(ET.parse(temporary).getroot().find("node"), hub)
+        temporary.replace(OUTPUT)
+    finally:
+        temporary.unlink(missing_ok=True)
+    if OUTPUT.read_bytes() != data:
+        raise ValueError(f"Export changed during verification: {OUTPUT}")
     print(f"{OUTPUT}: verified {len(visited)} notes across {len(list(saved.iter('node')))} topics.")
-    print(f"Matching vault copy: {PROJECT.name}/{VAULT_COPY.name}")
 
 
 if __name__ == "__main__":
