@@ -394,7 +394,9 @@
     "n": {},
     "Next": {}
   },
-  "navigationHistory": [],
+  "navigationHistory": [
+    "Linguistics/LINGUISTICS.md"
+  ],
   "allowOntologySuggester": true,
   "ontologySuggesterParentTrigger": "::p",
   "ontologySuggesterChildTrigger": "::c",
@@ -442,7 +444,7 @@
   ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "Linguistics/Categories/Attention and support.md",
+  "lastActivePath": "Linguistics/LINGUISTICS.md",
   "pinnedNodes": [],
   "periodicPinSettings": {
     "day": {
