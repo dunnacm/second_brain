@@ -60,7 +60,7 @@ const OMock=(()=>{
  class TFile {constructor(name){this.path=name+".md";this.extension="md";this.basename=name;}}
  for(const name of Object.keys(notes)) records.set(name+".md",new TFile(name));
  const files=[...records.values()];
- const events={on:()=>({})};
+ const events={on:(name,fn)=>({name,fn})};
  const modalParent=document.getElementById("modals");
  const opened=[];let picker,modal;
  const workspace={...events,onLayoutReady:fn=>fn(),requestSaveLayout(){},getLeafById:id=>workspace.reader,
@@ -80,7 +80,7 @@ const OMock=(()=>{
  leaf.parent.parent.children.push(leaf.parent);workspace.activeLeaf=leaf;
  const leaf2={...leaf,box:document.getElementById("second")};
  class Plugin {
-   register(){} registerEvent(){} addRibbonIcon(){} addCommand(){}
+   register(){} registerEvent(e){(this.handlers??={})[e.name]=e.fn;} addRibbonIcon(){} addCommand(){}
    registerView(t,fn){this.factory=fn;}
    async loadData(){return {root:"Logic.md",expanded:[["Logic.md",3]]};}
    async saveData(s){this.saved=s;}
@@ -95,7 +95,7 @@ const OMock=(()=>{
    open(){modalParent.append(this.contentEl);this.onOpen();modal=this;}
    close(){this.onClose();this.contentEl.remove();modal=null;}
  }
- return {app,leaf,leaf2,opened,Plugin,TFile,ItemView,FuzzySuggestModal,Modal,
+ return {app,leaf,leaf2,opened,Plugin,TFile,ItemView,FuzzySuggestModal,Modal,Platform:{isMobile:false},
     Scope:class{register(){}},Notice:class{},Menu:class{addItem(){}showAtPosition(){}},get picker(){return picker;},dismiss(){modal?.close();}};
 })();
 window.testApi=OMock;
@@ -110,7 +110,7 @@ const check=(ok,label)=>{if(!ok)throw new Error(label);report("PASS "+label);};
 const delay=n=>new Promise(r=>setTimeout(r,n));
 const O=window.testApi;
 async function run(){
- const p=new module.exports();p.app=O.app;p.manifest={name:"New Juggl",version:"1.5.0"};
+ const p=new module.exports();p.app=O.app;p.manifest={name:"New Juggl",version:"1.5.1"};
  // A metadata refresh can discard cards and queue another draw between frames.
  // Keep the assertions strict, but wait for every open pane to finish drawing.
  const frame=async()=>{
@@ -238,6 +238,50 @@ async function run(){
  check(!t.preview.hidden&&t.preview.textContent.includes("Preview of this sample note"),"Hover preview uses note content");
  t.dismissPreview();
  await view.onClose();check(!p.views.size,"Clean up both leaves");
+
+ // Use the registered handlers, including Obsidian's overlapping file/editor events.
+ {
+   function menu() {
+     return {items:[],addItem(make){
+       const item={
+         setTitle(s){this.title=s;return this;},setIcon(s){this.icon=s;return this;},
+         setSubmenu(){return this.child=menu();},onClick(cb){this.click=cb;return this;}
+       };
+       make(item);this.items.push(item);return this;
+     }};
+   }
+   const file=O.app.vault.getAbstractFileByPath(r),other=O.app.vault.getAbstractFileByPath("Types of Logic.md");
+   const open=p.handlers["file-menu"],editor=p.handlers["editor-menu"];
+   const main=menu(),edit=menu(),excluded=menu();
+   open(main,file);editor(main,null,{file});editor(edit,null,{file:other});
+   const img=new O.TFile("Attachment");img.extension="png";
+   open(excluded,img);open(excluded,{});editor(excluded,null,{});
+   check(main.items.length===1&&main.items[0].title==="New Juggl"&&!main.items[0].click,"One New Juggl submenu per note");
+   check(!excluded.items.length&&edit.items[0].child.items.length===5,"Editor submenu and Markdown-only filtering");
+   const choices=main.items[0].child.items;
+   check(choices.map(c=>c.title).join("|")==="Open|Open in new tab|Open in new tab group|Open in side panel|Open in new window","Five graph destinations in order");
+   const w=O.app.workspace,created=[],revealed=[];
+   w.rootSplit={};w.rightSplit={};w.getLeavesOfType=()=>created;
+   w.revealLeaf=async l=>{revealed.push(l);w.activeLeaf=l;};
+   const makeLeaf=kind=>{
+     const root=kind==="side"?w.rightSplit:kind==="window"?{}:w.rootSplit;
+     const l={kind,getRoot:()=>root,getContainer:()=>({win:window}),
+       async setViewState(state){
+         this.path=p.startFor(this).root;
+         this.view={go:path=>{this.path=path;},tree:{bindWindow:win=>{this.bound=win;}}};
+       }};
+     created.push(l);return l;
+   };
+   w.getLeaf=makeLeaf;w.getRightLeaf=split=>!split&&makeLeaf("side");
+   await choices[0].click();await edit.items[0].child.items[0].click();
+   check(created.length===1&&created[0].path===other.path&&revealed[0]===revealed[1],"Open reuses the current main graph");
+   await choices[1].click();await choices[2].click();await choices[3].click();
+   await edit.items[0].child.items[3].click();await choices[4].click();
+   check(created.map(l=>l.kind).join(",")==="tab,tab,split,side,window"&&created[3].path===other.path,"Independent tabs and groups with one reusable right pane");
+   check(created[4].bound===window&&created[4].path===r&&created[0].path===other.path&&created.every(l=>!p.launches.has(l)),"Window binds separately and releases launch state");
+   O.Platform.isMobile=true;const phone=menu();open(phone,file);O.Platform.isMobile=false;
+   check(phone.items[0].child.items.length===4,"Desktop-only window command omitted on mobile");
+ }
 
  report("DONE");document.title="PASS · New Juggl";
 }

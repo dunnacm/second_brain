@@ -1,5 +1,5 @@
 "use strict";
-// New Juggl 1.5.0 · branch-notes · Obsidian plugin
+// New Juggl 1.5.1 · branch-notes · Obsidian plugin
 const import_obsidian=require("obsidian");
 // Graph model. Paths identify files. A map placement has its own stable route.
 const UP = 1, DOWN = 2, BOTH = 3, WIDTH = 212, RADIUS = 11, ABOVE = 22, BELOW = 108;
@@ -1806,19 +1806,26 @@ class TreeView extends import_obsidian.ItemView {
         return;
       }
       const workspace = this.app.workspace;
+      const inSidebar = workspace.rightSplit && this.leaf.getRoot() === workspace.rightSplit;
       const group = this.leaf.parent;
       const siblings = group.parent?.direction === "vertical" ? group.parent.children : [];
       const index = siblings.indexOf(group);
       const neighbors = [siblings[index - 1], siblings[index + 1]];
       let reader = this.readerId ? workspace.getLeafById(this.readerId) : null;
-      if (!reader || !neighbors.includes(reader.parent) || reader.getViewState().pinned ||
+      if (!reader || (inSidebar ? reader.getRoot() !== workspace.rootSplit : !neighbors.includes(reader.parent)) || reader.getViewState().pinned ||
           !["markdown", "empty"].includes(reader.getViewState().type)) {
-        const adjacent = neighbors.find(tabs =>
-          tabs?.type === "tabs" && tabs.children.some(leaf =>
-            ["markdown", "empty"].includes(leaf.getViewState().type)));
-        reader = adjacent
-          ? workspace.createLeafInParent(adjacent, adjacent.children.length)
-          : workspace.createLeafBySplit(this.leaf, "vertical", true);
+        if (inSidebar) {
+          // Keep the narrow sidebar for the graph. Give it a reader in the main workspace.
+          const tabs = workspace.getMostRecentLeaf(workspace.rootSplit)?.parent;
+          reader = tabs ? workspace.createLeafInParent(tabs, tabs.children.length) : workspace.getLeaf("tab");
+        } else {
+          const adjacent = neighbors.find(tabs =>
+            tabs?.type === "tabs" && tabs.children.some(leaf =>
+              ["markdown", "empty"].includes(leaf.getViewState().type)));
+          reader = adjacent
+            ? workspace.createLeafInParent(adjacent, adjacent.children.length)
+            : workspace.createLeafBySplit(this.leaf, "vertical", true);
+        }
         this.readerId = reader.id;
         workspace.requestSaveLayout();
       }
@@ -1841,25 +1848,16 @@ class BranchNotes extends import_obsidian.Plugin {
 
 
   async openWindow(path) {
-    if (!(this.app.vault.getAbstractFileByPath(path) instanceof import_obsidian.TFile)) {
+    const file = this.app.vault.getAbstractFileByPath(path);
+    if (!(file instanceof import_obsidian.TFile)) {
       new import_obsidian.Notice("This note is no longer available.");
       return;
     }
-    const workspace = this.app.workspace;
-    try {
-      const leaf = workspace.getLeaf(import_obsidian.Platform.isMobile ? "tab" : "window");
-      this.launches.set(leaf, path);
-      try {
-        await leaf.setViewState({ type: VIEW, active: true });
-        await workspace.revealLeaf(leaf);
-        leaf.view.tree?.bindWindow(leaf.getContainer().win);
-      } finally {
-        this.launches.delete(leaf);
-      }
-      if (import_obsidian.Platform.isMobile) new import_obsidian.Notice("Opened in a new tab. Separate windows require Obsidian Desktop.");
-    } catch {
-      new import_obsidian.Notice("Could not open a new graph window.");
+    if (import_obsidian.Platform.isMobile) {
+      new import_obsidian.Notice("Opened in a new tab. Separate windows require Obsidian Desktop.");
+      return this.show(file, "tab");
     }
+    return this.show(file, "window");
   }
   remember(state,view) {
     if(!this.last || this.app.workspace.activeLeaf===view.leaf || this.views.size<=1 ||
@@ -1944,7 +1942,9 @@ class BranchNotes extends import_obsidian.Plugin {
 
 
     this.registerView(VIEW, (leaf) => new TreeView(leaf, this));
-    this.addRibbonIcon("network", "Open New Juggl", () => void this.show(this.app.workspace.getActiveFile()));
+    // Obsidian uses the original registration title as the saved ribbon position key.
+    const ribbon = this.addRibbonIcon("network", "Open New Juggl", () => void this.show(this.app.workspace.getActiveFile()));
+    ribbon?.setAttribute("aria-label", "New Juggl");
     this.addCommand({ id: "open-tree", name: "Open hierarchy for current note", callback: () => void this.show(this.app.workspace.getActiveFile()) });
     this.addCommand({ id: "resume-tree", name: "Resume last hierarchy", callback: () => void this.show(null) });
     this.addCommand({ id: "choose-note", name: "Choose starting note", callback: () => {
@@ -1954,21 +1954,66 @@ class BranchNotes extends import_obsidian.Plugin {
     const openMenu = (menu, file) => {
       if (!(file instanceof import_obsidian.TFile) || file.extension.toLowerCase() !== "md" || menus.has(menu)) return;
       menus.add(menu);
-      menu.addItem((item) => item.setTitle("Open New Juggl").setIcon("network").onClick(() => void this.show(file)));
+      menu.addItem(item => {
+        item.setTitle("New Juggl").setIcon("network");
+        const options = [
+          ["Open", "reuse", "network"],
+          ["Open in new tab", "tab", "plus-square"],
+          ["Open in new tab group", "split", "separator-vertical"],
+          ["Open in side panel", "side", "panel-right"]
+        ];
+        if (!import_obsidian.Platform.isMobile) options.push(["Open in new window", "window", "picture-in-picture-2"]);
+        const populate = submenu => {
+          for (const [title, destination, icon] of options) {
+            submenu.addItem(choice => choice.setTitle(title).setIcon(icon)
+              .onClick(() => this.show(file, destination)));
+          }
+        };
+        if (typeof item.setSubmenu === "function") populate(item.setSubmenu());
+        else item.onClick(event => {
+          const popup = new import_obsidian.Menu();
+          populate(popup);
+          popup.showAtMouseEvent(event);
+        });
+      });
     };
     this.registerEvent(this.app.workspace.on("file-menu", openMenu));
-    this.registerEvent(this.app.workspace.on("editor-menu", (menu, _editor, info) => openMenu(menu, info.file)));
+    this.registerEvent(this.app.workspace.on("editor-menu", (menu, _editor, info) => openMenu(menu, info?.file)));
   }
-  async show(file) {
+  async show(file, destination = "reuse") {
     const workspace = this.app.workspace;
-    let leaf = workspace.activeLeaf?.view instanceof TreeView ? workspace.activeLeaf : workspace.getLeavesOfType(VIEW)[0];
-    if (!leaf) {
-      leaf = workspace.getLeaf("tab");
-      await leaf.setViewState({ type: VIEW, active: true });
+    const path = file?.extension?.toLowerCase() === "md" ? file.path : null;
+    if (path && this.app.vault.getAbstractFileByPath(path) !== file) {
+      new import_obsidian.Notice("This note is no longer available.");
+      return;
     }
-    await workspace.revealLeaf(leaf);
-    if (leaf.view instanceof TreeView && file?.extension.toLowerCase() === "md") {
-      leaf.view.go(file.path);
+    let leaf;
+    try {
+      if (destination === "reuse" || destination === "side") {
+        const root = destination === "side" ? workspace.rightSplit : workspace.rootSplit;
+        const matches = workspace.getLeavesOfType(VIEW).filter(l => l.getRoot() === root);
+        leaf = matches.includes(workspace.activeLeaf) ? workspace.activeLeaf : matches[0];
+        if (leaf) {
+          await workspace.revealLeaf(leaf);
+          if (path) leaf.view.go(path);
+          return;
+        }
+      }
+      leaf = destination === "side" ? workspace.getRightLeaf(false)
+        : workspace.getLeaf(destination === "reuse" ? "tab" : destination);
+      if (!leaf) throw new Error("No workspace pane available");
+      if (path && !this.index.has(path)) this.index.refresh(path);
+      if (path) this.launches.set(leaf, path);
+      try {
+        await leaf.setViewState({ type: VIEW, active: true });
+        await workspace.revealLeaf(leaf);
+        if (destination === "window") leaf.view.tree?.bindWindow(leaf.getContainer().win);
+      } finally {
+        this.launches.delete(leaf);
+      }
+    } catch (error) {
+      console.error("New Juggl could not open the graph", error);
+      new import_obsidian.Notice("Could not open the New Juggl graph here.");
     }
   }
 };
