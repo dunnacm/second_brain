@@ -1,0 +1,6 @@
+---
+down:
+  - "[[Python]]"
+  - "[[Mathematica]]"
+tags:
+---
