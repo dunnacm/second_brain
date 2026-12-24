@@ -2,10 +2,10 @@
   "customOrder": {
     "/": {
       "children": [
+        "Branch-Notes-1.5.0.zip",
         "Branch-Notes-1.1.0.zip",
         "Branch-Notes-1.1.1.zip",
         "README.md",
-        "Untitled.md",
         "MatheMagics",
         "Linguistics",
         "Books",
@@ -29,6 +29,7 @@
     },
     "Assets & Resources/Assets/Images": {
       "children": [
+        "Assets & Resources/Assets/Images/Linguistics",
         "Assets & Resources/Assets/Images/Pasted image 20260320153359.png",
         "Assets & Resources/Assets/Images/Pasted image 20260320154237.png",
         "Assets & Resources/Assets/Images/Pasted image 20260323045654.png",
@@ -150,6 +151,623 @@
         "Assets & Resources/Assets/Images/Pasted image 20251105220820.png",
         "Assets & Resources/Assets/Images/peak_step_diagram_fixed.png",
         "Assets & Resources/Assets/Images/segment_midpoint_K_L_no_star.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Categories",
+        "Assets & Resources/Assets/Images/Linguistics/Change",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement",
+        "Assets & Resources/Assets/Images/Linguistics/Time"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Categories": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Categories/Change - mnemonic.png",
+        "Assets & Resources/Assets/Images/Linguistics/Categories/Comparison - mnemonic.png",
+        "Assets & Resources/Assets/Images/Linguistics/Categories/Language & Reasoning - mnemonic.png",
+        "Assets & Resources/Assets/Images/Linguistics/Categories/Life & Mind - mnemonic.png",
+        "Assets & Resources/Assets/Images/Linguistics/Categories/Natural Environment - mnemonic.png",
+        "Assets & Resources/Assets/Images/Linguistics/Categories/Objects & Activities - mnemonic.png",
+        "Assets & Resources/Assets/Images/Linguistics/Categories/People & Society - mnemonic.png",
+        "Assets & Resources/Assets/Images/Linguistics/Categories/Physical Properties - mnemonic.png",
+        "Assets & Resources/Assets/Images/Linguistics/Categories/Quantity & Measurement - mnemonic.png",
+        "Assets & Resources/Assets/Images/Linguistics/Categories/Space & Movement - mnemonic.png",
+        "Assets & Resources/Assets/Images/Linguistics/Categories/Time - mnemonic.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Change": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Change/Covariation",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Kind of change",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Magnitude of change",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Overviews",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Pattern over time",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Rate of change",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Reversibility & return",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Change - diagram key.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Change/Covariation": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Change/Covariation/Change - direct proportion.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Covariation/Change - inverse proportion.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Covariation/Change - negative association.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Covariation/Change - no clear association.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Covariation/Change - positive association.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Change/Kind of change": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Change/Kind of change/Change - adjust.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Kind of change/Change - appear.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Kind of change/Change - begin.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Kind of change/Change - finish.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Kind of change/Change - halfway through.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Kind of change/Change - replace with.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Kind of change/Change - shift.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Kind of change/Change - substitute for.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Kind of change/Change - turn into.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Kind of change/Change - vanish.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Change/Magnitude of change": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Change/Magnitude of change/Change - from to.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Magnitude of change/Change - increase by.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Magnitude of change/Change - increase by percent.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Magnitude of change/Change - increase to percent.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Magnitude of change/Change - moderate.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Magnitude of change/Change - percentage points.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Magnitude of change/Change - relative increase.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Magnitude of change/Change - slight.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Magnitude of change/Change - substantial.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Change/Overviews": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Change/Overviews/Change - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Overviews/Covariation - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Overviews/Kind of change - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Overviews/Magnitude of change - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Overviews/Pattern over time - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Overviews/Rate of change - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Overviews/Reversibility & return - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Overviews/Trends & outcomes - visual overview.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Change/Pattern over time": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Change/Pattern over time/Change - abrupt.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Pattern over time/Change - alternate.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Pattern over time/Change - continuous.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Pattern over time/Change - cycle.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Pattern over time/Change - erratic.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Pattern over time/Change - fluctuate.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Pattern over time/Change - gradual.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Pattern over time/Change - level off.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Pattern over time/Change - oscillate.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Pattern over time/Change - settle.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Pattern over time/Change - steady.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Pattern over time/Change - stepwise.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Change/Rate of change": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Change/Rate of change/Change - constant rate.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Rate of change/Change - rapidly.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Rate of change/Change - slow down.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Rate of change/Change - slowly.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Rate of change/Change - speed up.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Rate of change/Change - variable rate.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Change/Reversibility & return": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Change/Reversibility & return/Change - irreversible.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Reversibility & return/Change - recover.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Reversibility & return/Change - regain.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Reversibility & return/Change - restore.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Reversibility & return/Change - reversible.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Reversibility & return/Change - revert.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes/Change - accumulate.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes/Change - constant.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes/Change - contract.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes/Change - deplete.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes/Change - deteriorate.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes/Change - enlarge.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes/Change - expand.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes/Change - fall.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes/Change - improve.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes/Change - resilient.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes/Change - rise.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes/Change - shrink.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes/Change - stable.png",
+        "Assets & Resources/Assets/Images/Linguistics/Change/Trends & outcomes/Change - unstable.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Comparison": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Basis & standard",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing degrees",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Contrast in language",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Difference & distinction",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Identity, similarity & equivalence",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Overviews",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparison - diagram key.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Comparison/Basis & standard": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Basis & standard/Comparison - compared with.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Basis & standard/Comparison - exceed.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Basis & standard/Comparison - fall below.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Basis & standard/Comparison - in terms of height.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Basis & standard/Comparison - in terms of width.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Basis & standard/Comparison - meet.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Basis & standard/Comparison - relative to.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing degrees": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing degrees/Comparison - as as.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing degrees/Comparison - equally.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing degrees/Comparison - less than.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing degrees/Comparison - steeper than.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing degrees/Comparison - the least steep.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing degrees/Comparison - the steepest.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - as many as.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - as much as.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - eight fewer.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - eight more.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - equal to.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - fewer apples.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - four liters less.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - four liters more.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - less water.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - more apples.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - more water.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - one third as many.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - three times as many.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - three times as much.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Comparing quantities/Comparison - unequal to.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Comparison/Contrast in language": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Contrast in language/Comparison - by contrast.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Contrast in language/Comparison - on the other hand.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Contrast in language/Comparison - unlike.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Contrast in language/Comparison - whereas.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Contrast in language/Comparison - while.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Comparison/Difference & distinction": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Difference & distinction/Comparison - different from.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Difference & distinction/Comparison - opposite.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Difference & distinction/Comparison - tell apart.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Comparison/Identity, similarity & equivalence": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Identity, similarity & equivalence/Comparison - equivalent to.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Identity, similarity & equivalence/Comparison - indistinguishable.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Identity, similarity & equivalence/Comparison - is to as is to.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Identity, similarity & equivalence/Comparison - similar to.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Identity, similarity & equivalence/Comparison - the very same.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Comparison/Overviews": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Overviews/Basis & standard - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Overviews/Comparing degrees - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Overviews/Comparing quantities - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Overviews/Comparison - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Overviews/Contrast in language - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Overviews/Difference & distinction - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Comparison/Overviews/Identity, similarity & equivalence - visual overview.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Arithmetic operations",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Bounds & precision",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Degree, intensity & completeness",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Overviews",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Parts, ratios & proportions",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Sufficiency & excess",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Units & scales",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Quantity & Measurement - diagram key.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Arithmetic operations": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Arithmetic operations/Quantity & Measurement - add to.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Arithmetic operations/Quantity & Measurement - divide by.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Arithmetic operations/Quantity & Measurement - equal grouping.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Arithmetic operations/Quantity & Measurement - equal sharing.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Arithmetic operations/Quantity & Measurement - multiply by.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Arithmetic operations/Quantity & Measurement - remainder.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Arithmetic operations/Quantity & Measurement - subtract from.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Bounds & precision": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Bounds & precision/Quantity & Measurement - about.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Bounds & precision/Quantity & Measurement - at least.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Bounds & precision/Quantity & Measurement - at most.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Bounds & precision/Quantity & Measurement - exactly.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Bounds & precision/Quantity & Measurement - just over.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Bounds & precision/Quantity & Measurement - just under.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Bounds & precision/Quantity & Measurement - less than.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Bounds & precision/Quantity & Measurement - more than.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Degree, intensity & completeness": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Degree, intensity & completeness/Quantity & Measurement - almost entirely.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Degree, intensity & completeness/Quantity & Measurement - completely.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Degree, intensity & completeness/Quantity & Measurement - extremely.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Degree, intensity & completeness/Quantity & Measurement - moderately.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Degree, intensity & completeness/Quantity & Measurement - partly.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Degree, intensity & completeness/Quantity & Measurement - slightly.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Degree, intensity & completeness/Quantity & Measurement - very.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - a dozen.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - a few.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - a great deal of.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - a little.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - a lot of.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - all.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - any.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - both.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - each.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - either.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - every.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - few.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - little.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - many.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - most.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - much.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - neither.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - none of.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - one.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - several.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - some.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - some of.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - two.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Number & amount/Quantity & Measurement - zero.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Overviews": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Overviews/Arithmetic operations - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Overviews/Bounds & precision - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Overviews/Degree, intensity & completeness - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Overviews/Number & amount - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Overviews/Parts, ratios & proportions - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Overviews/Quantity & Measurement - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Overviews/Sufficiency & excess - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Overviews/Units & scales - visual overview.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Parts, ratios & proportions": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Parts, ratios & proportions/Quantity & Measurement - equal share.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Parts, ratios & proportions/Quantity & Measurement - for every.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Parts, ratios & proportions/Quantity & Measurement - half.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Parts, ratios & proportions/Quantity & Measurement - out of.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Parts, ratios & proportions/Quantity & Measurement - per.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Parts, ratios & proportions/Quantity & Measurement - percent.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Parts, ratios & proportions/Quantity & Measurement - portion.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Parts, ratios & proportions/Quantity & Measurement - proportion.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Parts, ratios & proportions/Quantity & Measurement - quarter.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Parts, ratios & proportions/Quantity & Measurement - third.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Parts, ratios & proportions/Quantity & Measurement - whole.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Sufficiency & excess": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Sufficiency & excess/Quantity & Measurement - enough.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Sufficiency & excess/Quantity & Measurement - just enough.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Sufficiency & excess/Quantity & Measurement - not enough.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Sufficiency & excess/Quantity & Measurement - plenty of.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Sufficiency & excess/Quantity & Measurement - too few.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Sufficiency & excess/Quantity & Measurement - too little.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Sufficiency & excess/Quantity & Measurement - too many.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Sufficiency & excess/Quantity & Measurement - too much.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Units & scales": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Units & scales/Quantity & Measurement - convert.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Units & scales/Quantity & Measurement - count.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Units & scales/Quantity & Measurement - interval.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Units & scales/Quantity & Measurement - measure.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Units & scales/Quantity & Measurement - tick.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Units & scales/Quantity & Measurement - unit.png",
+        "Assets & Resources/Assets/Images/Linguistics/Quantity & Measurement/Units & scales/Quantity & Measurement - zero point.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Space & Movement": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Overviews",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Spatial extent",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Space & Movement - diagram key.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - across.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - along.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - around.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - away from.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - back and forth.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - backward.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - crawl.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - diagonally.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - down.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - fast.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - forward.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - from.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - glide.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - into.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - inward.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - off.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - onto.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - out of.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - outward.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - over.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - past.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - roll.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - sideways.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - slowly.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - spin.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - through.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - to.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - toward.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - under.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - up.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - via.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Movement/Movement - walk.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Overviews": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Overviews/Movement - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Overviews/Position - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Overviews/Space & Movement - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Overviews/Spatial extent - visual overview.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - 5 km away.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - aboard.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - above.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - against.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - alongside.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - amid.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - among.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - around.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - astride.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - at.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - atop.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - behind.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - below.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - beside.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - between.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - beyond.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - facing.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - facing away.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - far from.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - here.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - in front of.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - in the center.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - inside.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - left of.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - near.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - off.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - on.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - on the boundary.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - opposite.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - outside.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - right of.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Position/Position - there.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Spatial extent": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Spatial extent/Spatial extent - across the width.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Spatial extent/Spatial extent - all over.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Spatial extent/Spatial extent - along the length.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Spatial extent/Spatial extent - around the edge.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Spatial extent/Spatial extent - as far as.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Spatial extent/Spatial extent - from to.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Spatial extent/Spatial extent - in patches.png",
+        "Assets & Resources/Assets/Images/Linguistics/Space & Movement/Spatial extent/Spatial extent - throughout.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Time": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Time/Boundaries & duration",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Continuity & permanence",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Overviews",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Relations between events",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Sequence & chronology",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Timing & punctuality",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Time - diagram key.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Time/Boundaries & duration": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Time/Boundaries & duration/Time - between and.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Boundaries & duration/Time - briefly.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Boundaries & duration/Time - by.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Boundaries & duration/Time - for.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Boundaries & duration/Time - for a long time.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Boundaries & duration/Time - from.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Boundaries & duration/Time - from to.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Boundaries & duration/Time - since.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Boundaries & duration/Time - until.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Boundaries & duration/Time - within.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Time/Continuity & permanence": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Time/Continuity & permanence/Time - continuously.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Continuity & permanence/Time - intermittently.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Continuity & permanence/Time - permanently.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Continuity & permanence/Time - temporarily.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - at.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - at present.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - date.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - earlier.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - era.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - formerly.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - in.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - in the distant future.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - just now.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - lately.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - later.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - long ago.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - now.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - on.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - period.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - recently.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - someday.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Locating an event/Time - soon.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Time/Overviews": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Time/Overviews/Boundaries & duration - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Overviews/Continuity & permanence - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Overviews/Locating an event - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Overviews/Recurrence - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Overviews/Relations between events - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Overviews/Sequence & chronology - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Overviews/Time - visual overview.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Overviews/Timing & punctuality - visual overview.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - again.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - always.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - annually.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - daily.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - every other day.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - irregularly.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - monthly.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - never.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - often.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - once.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - rarely.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - regularly.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - repeatedly.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - sometimes.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - twice.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - usually.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Recurrence/Time - weekly.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Time/Relations between events": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Time/Relations between events/Time - after.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Relations between events/Time - after a while.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Relations between events/Time - before.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Relations between events/Time - during.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Relations between events/Time - immediately after.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Relations between events/Time - simultaneously.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Relations between events/Time - throughout.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Relations between events/Time - while.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Time/Sequence & chronology": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Time/Sequence & chronology/Time - at first.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Sequence & chronology/Time - finally.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Sequence & chronology/Time - first.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Sequence & chronology/Time - lastly.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Sequence & chronology/Time - next.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Sequence & chronology/Time - subsequently.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "Assets & Resources/Assets/Images/Linguistics/Time/Timing & punctuality": {
+      "children": [
+        "Assets & Resources/Assets/Images/Linguistics/Time/Timing & punctuality/Time - early.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Timing & punctuality/Time - in time.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Timing & punctuality/Time - late.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Timing & punctuality/Time - on time.png",
+        "Assets & Resources/Assets/Images/Linguistics/Time/Timing & punctuality/Time - too late.png"
       ],
       "sortOrder": "custom"
     },
@@ -331,407 +949,458 @@
     },
     "Linguistics": {
       "children": [
-        "Linguistics/Vocabulary-by-Meaning-Review.canvas",
-        "Linguistics/export_graph.py",
         "Linguistics/LINGUISTICS.md",
-        "Linguistics/Linguistics Protocol.md",
-        "Linguistics/Categories.md",
-        "Linguistics/Linguistics Inbox.md",
-        "Linguistics/Categories",
-        "Linguistics/Images",
-        "Linguistics/Family",
-        "Linguistics/Entries"
+        "Linguistics/Protocols and Procedures.md",
+        "Linguistics/Words",
+        "Linguistics/Categories"
       ],
       "sortOrder": "custom"
     },
     "Linguistics/Categories": {
       "children": [
-        "Linguistics/Categories/Luck.md",
-        "Linguistics/Categories/Time.md",
-        "Linguistics/Categories/Naïveté.md",
-        "Linguistics/Categories/Clarity.md",
-        "Linguistics/Categories/Control and constraint.md",
-        "Linguistics/Categories/Struggle and persistence.md",
-        "Linguistics/Categories/Distortion.md",
-        "Linguistics/Categories/Argument and persuasion.md",
-        "Linguistics/Categories/Ideas and guiding principles.md",
-        "Linguistics/Categories/New.md",
-        "Linguistics/Categories/Old.md",
-        "Linguistics/Categories/Crossing paths.md",
-        "Linguistics/Categories/Distance and extent.md",
-        "Linguistics/Categories/Small amounts and slight degree.md",
-        "Linguistics/Categories/Large amounts and high degree.md",
-        "Linguistics/Categories/Help.md",
-        "Linguistics/Categories/In between.md",
-        "Linguistics/Categories/Out.md",
-        "Linguistics/Categories/Appearance and portrayal.md",
-        "Linguistics/Categories/Everyday life.md",
-        "Linguistics/Categories/Attention and support.md",
-        "Linguistics/Categories/Power.md",
-        "Linguistics/Categories/Thought and reasoning.md",
-        "Linguistics/Categories/Age.md",
-        "Linguistics/Categories/Change.md",
-        "Linguistics/Categories/Chains and weaving.md",
-        "Linguistics/Categories/Understanding and judgment.md",
-        "Linguistics/Categories/Paths and distance.md",
-        "Linguistics/Categories/Quantity and degree.md",
-        "Linguistics/Categories/Down.md",
-        "Linguistics/Categories/Position and movement.md",
-        "Linguistics/Categories/Pride and ridicule.md"
+        "Linguistics/Categories/Categories.md",
+        "Linguistics/Categories/Language & Reasoning",
+        "Linguistics/Categories/People & Society",
+        "Linguistics/Categories/Objects & Activities",
+        "Linguistics/Categories/Life & Mind",
+        "Linguistics/Categories/Comparison",
+        "Linguistics/Categories/Space & Movement",
+        "Linguistics/Categories/Quantity & Measurement",
+        "Linguistics/Categories/Time",
+        "Linguistics/Categories/Change",
+        "Linguistics/Categories/Natural Environment",
+        "Linguistics/Categories/Physical Properties"
       ],
       "sortOrder": "custom"
     },
-    "Linguistics/Entries": {
+    "Linguistics/Categories/Change": {
       "children": [
-        "Linguistics/Entries/Alter.md",
-        "Linguistics/Entries/'［something］ fell into ［possessive determiners］ hands'.md",
-        "Linguistics/Entries/Yield.md",
-        "Linguistics/Entries/Weave.md",
-        "Linguistics/Entries/Venerate.md",
-        "Linguistics/Entries/Twist.md",
-        "Linguistics/Entries/Thread.md",
-        "Linguistics/Entries/'The ordinary'.md",
-        "Linguistics/Entries/Tapestry.md",
-        "Linguistics/Entries/Tangle.md",
-        "Linguistics/Entries/Struggle.md",
-        "Linguistics/Entries/Seem.md",
-        "Linguistics/Entries/Rationing.md",
-        "Linguistics/Entries/Scorn.md",
-        "Linguistics/Entries/Principle.md",
-        "Linguistics/Entries/Jeer.md",
-        "Linguistics/Entries/Precept.md",
-        "Linguistics/Entries/Portrait.md",
-        "Linguistics/Entries/Outworn.md",
-        "Linguistics/Entries/Mock.md",
-        "Linguistics/Entries/Largely.md",
-        "Linguistics/Entries/Jargon.md",
-        "Linguistics/Entries/'Impinge upon'.md",
-        "Linguistics/Entries/'In so far as'.md",
-        "Linguistics/Entries/Idea.md",
-        "Linguistics/Entries/Flout.md",
-        "Linguistics/Entries/Excessive.md",
-        "Linguistics/Entries/'Far earlier'.md",
-        "Linguistics/Entries/Enslaved.md",
-        "Linguistics/Entries/'Drive out ［someone］'.md",
-        "Linguistics/Entries/Control.md",
-        "Linguistics/Entries/Concept.md",
-        "Linguistics/Entries/Clutches.md",
-        "Linguistics/Entries/'Clear up'.md",
-        "Linguistics/Entries/'Chain of reasoning'.md",
-        "Linguistics/Entries/'Cannot help wondering'.md",
-        "Linguistics/Entries/'Attend to'.md",
-        "Linguistics/Entries/Argument.md",
-        "Linguistics/Entries/Appear.md",
-        "Linguistics/Entries/Ally.md",
-        "Linguistics/Entries/'A trifle'.md",
-        "Linguistics/Entries/'A trifle naïve'.md"
+        "Linguistics/Categories/Change/Acceleration & deceleration.md",
+        "Linguistics/Categories/Change/Alternation.md",
+        "Linguistics/Categories/Change/Association.md",
+        "Linguistics/Categories/Change/Change.md",
+        "Linguistics/Categories/Change/Change in units.md",
+        "Linguistics/Categories/Change/Consistency (change).md",
+        "Linguistics/Categories/Change/Constancy & stability.md",
+        "Linguistics/Categories/Change/Constant & variable rates.md",
+        "Linguistics/Categories/Change/Covariation.md",
+        "Linguistics/Categories/Change/Cycles.md",
+        "Linguistics/Categories/Change/Direct proportion.md",
+        "Linguistics/Categories/Change/Emergence & disappearance.md",
+        "Linguistics/Categories/Change/Evaluation.md",
+        "Linguistics/Categories/Change/Fluctuation & oscillation.md",
+        "Linguistics/Categories/Change/Form of progression.md",
+        "Linguistics/Categories/Change/Gradual & abrupt transitions.md",
+        "Linguistics/Categories/Change/Increase & decrease.md",
+        "Linguistics/Categories/Change/Initial & final values.md",
+        "Linguistics/Categories/Change/Inverse proportion.md",
+        "Linguistics/Categories/Change/Kind of change.md",
+        "Linguistics/Categories/Change/Magnitude of change.md",
+        "Linguistics/Categories/Change/Measuring a change.md",
+        "Linguistics/Categories/Change/Modification.md",
+        "Linguistics/Categories/Change/No clear association.md",
+        "Linguistics/Categories/Change/Pattern over time.md",
+        "Linguistics/Categories/Change/Positive & negative association.md",
+        "Linguistics/Categories/Change/Possibility of reversal.md",
+        "Linguistics/Categories/Change/Progression.md",
+        "Linguistics/Categories/Change/Proportionality.md",
+        "Linguistics/Categories/Change/Rate of change.md",
+        "Linguistics/Categories/Change/Recovery.md",
+        "Linguistics/Categories/Change/Relative change.md",
+        "Linguistics/Categories/Change/Repeated variation.md",
+        "Linguistics/Categories/Change/Return & restoration.md",
+        "Linguistics/Categories/Change/Reversibility & return.md",
+        "Linguistics/Categories/Change/Size of a change.md",
+        "Linguistics/Categories/Change/Speed of change.md",
+        "Linguistics/Categories/Change/Stabilization.md",
+        "Linguistics/Categories/Change/Stages of a process.md",
+        "Linguistics/Categories/Change/Substitution (change).md",
+        "Linguistics/Categories/Change/Transformation.md",
+        "Linguistics/Categories/Change/Transition.md",
+        "Linguistics/Categories/Change/Trends & outcomes.md",
+        "Linguistics/Categories/Change/Expansion & contraction.md",
+        "Linguistics/Categories/Change/Accumulation & depletion.md",
+        "Linguistics/Categories/Change/Enlargement & reduction.md"
       ],
       "sortOrder": "custom"
     },
-    "Linguistics/Family": {
+    "Linguistics/Categories/Comparison": {
       "children": [
-        "Linguistics/Family/Ideational.md",
-        "Linguistics/Family/Twistiness.md",
-        "Linguistics/Family/'On principle'.md",
-        "Linguistics/Family/Jargony.md",
-        "Linguistics/Family/Idealness.md",
-        "Linguistics/Family/Jeeringly.md",
-        "Linguistics/Family/Weave shed.md",
-        "Linguistics/Family/Idealist.md",
-        "Linguistics/Family/Uncontrollably.md",
-        "Linguistics/Family/Conceivable.md",
-        "Linguistics/Family/Idealless.md",
-        "Linguistics/Family/Weaver's knot.md",
-        "Linguistics/Family/Twisted.md",
-        "Linguistics/Family/Large-mindedness.md",
-        "Linguistics/Family/Enlarger.md",
-        "Linguistics/Family/Ideaphoria.md",
-        "Linguistics/Family/Unseemliness.md",
-        "Linguistics/Family/Ideamonger.md",
-        "Linguistics/Family/Remote control.md",
-        "Linguistics/Family/Threadless.md",
-        "Linguistics/Family/'Twist and turn'.md",
-        "Linguistics/Family/Tangly.md",
-        "Linguistics/Family/'In the clutch'.md",
-        "Linguistics/Family/Seemly.md",
-        "Linguistics/Family/Unalterableness.md",
-        "Linguistics/Family/Uncontrollable.md",
-        "Linguistics/Family/Large-print.md",
-        "Linguistics/Family/Control account.md",
-        "Linguistics/Family/Self-control.md",
-        "Linguistics/Family/Enslave.md",
-        "Linguistics/Family/Tapestry-woven.md",
-        "Linguistics/Family/Ideal.md",
-        "Linguistics/Family/'Twist in the wind'.md",
-        "Linguistics/Family/Excessiveness.md",
-        "Linguistics/Family/Idealizer.md",
-        "Linguistics/Family/Large-minded.md",
-        "Linguistics/Family/'Under control'.md",
-        "Linguistics/Family/Idealization.md",
-        "Linguistics/Family/Tangled.md",
-        "Linguistics/Family/Jargonist.md",
-        "Linguistics/Family/'Appear in print'.md",
-        "Linguistics/Family/'Twist ［someone’s］ words'.md",
-        "Linguistics/Family/Struggler.md",
-        "Linguistics/Family/Controllership.md",
-        "Linguistics/Family/Large-scale.md",
-        "Linguistics/Family/Unseemly.md",
-        "Linguistics/Family/'Hang by a thread'.md",
-        "Linguistics/Family/Large.md",
-        "Linguistics/Family/Twister.md",
-        "Linguistics/Family/Argumental.md",
-        "Linguistics/Family/Portrait attachment.md",
-        "Linguistics/Family/Alterationist.md",
-        "Linguistics/Family/Ideally.md",
-        "Linguistics/Family/Portrait lens.md",
-        "Linguistics/Family/Conceptualizer.md",
-        "Linguistics/Family/Class struggle.md",
-        "Linguistics/Family/Appearingly.md",
-        "Linguistics/Family/Struggle for existence.md",
-        "Linguistics/Family/Entanglement.md",
-        "Linguistics/Family/Uncontrolled.md",
-        "Linguistics/Family/Jargon aphasia.md",
-        "Linguistics/Family/Arm-twisting.md",
-        "Linguistics/Family/Jargonistic.md",
-        "Linguistics/Family/Tapestry weave.md",
-        "Linguistics/Family/Threadlike.md",
-        "Linguistics/Family/Threadbare.md",
-        "Linguistics/Family/Scornfulness.md",
-        "Linguistics/Family/'Tangle with'.md",
-        "Linguistics/Family/Idea man.md",
-        "Linguistics/Family/Largish.md",
-        "Linguistics/Family/Preceptory.md",
-        "Linguistics/Family/Controlled.md",
-        "Linguistics/Family/Ideaistic.md",
-        "Linguistics/Family/'Struggle on'.md",
-        "Linguistics/Family/Alterant.md",
-        "Linguistics/Family/Mocker.md",
-        "Linguistics/Family/Largen.md",
-        "Linguistics/Family/Controllably.md",
-        "Linguistics/Family/Portrait bust.md",
-        "Linguistics/Family/Seemingness.md",
-        "Linguistics/Family/Argument from design.md",
-        "Linguistics/Family/Tanglement.md",
-        "Linguistics/Family/Argumentator.md",
-        "Linguistics/Family/Unprincipledness.md",
-        "Linguistics/Family/'Twist ［someone’s］ arm'.md",
-        "Linguistics/Family/'In control'.md",
-        "Linguistics/Family/Argumentize.md",
-        "Linguistics/Family/Disentanglement.md",
-        "Linguistics/Family/Seemingly.md",
-        "Linguistics/Family/Ideaed.md",
-        "Linguistics/Family/Threader.md",
-        "Linguistics/Family/Excessively.md",
-        "Linguistics/Family/Controlling interest.md",
-        "Linguistics/Family/Untangle.md",
-        "Linguistics/Family/Largeness.md",
-        "Linguistics/Family/Larger-than-life.md",
-        "Linguistics/Family/Preceptial.md",
-        "Linguistics/Family/Enlargement.md",
-        "Linguistics/Family/Control freak.md",
-        "Linguistics/Family/Largeheartedness.md",
-        "Linguistics/Family/Jargonish.md",
-        "Linguistics/Family/Seeming.md",
-        "Linguistics/Family/Idealess.md",
-        "Linguistics/Family/Excess.md",
-        "Linguistics/Family/Preceptist.md",
-        "Linguistics/Family/'Appearances to the contrary'.md",
-        "Linguistics/Family/Largehearted.md",
-        "Linguistics/Family/Idealistically.md",
-        "Linguistics/Family/Tongue twister.md",
-        "Linguistics/Family/Idealism.md",
-        "Linguistics/Family/Ideationally.md",
-        "Linguistics/Family/Uncontrollability.md",
-        "Linguistics/Family/Mockery.md",
-        "Linguistics/Family/Idealistic.md",
-        "Linguistics/Family/Ideate.md",
-        "Linguistics/Family/Large-mindedly.md",
-        "Linguistics/Family/Jeerer.md",
-        "Linguistics/Family/Entangle.md",
-        "Linguistics/Family/Ideation.md",
-        "Linguistics/Family/Mockingly.md",
-        "Linguistics/Family/Twistify.md",
-        "Linguistics/Family/'Writ large'.md",
-        "Linguistics/Family/Disentangle.md",
-        "Linguistics/Family/Jargoneer.md",
-        "Linguistics/Family/'At large'.md",
-        "Linguistics/Family/Twistedly.md",
-        "Linguistics/Family/Rethread.md",
-        "Linguistics/Family/Threadbareness.md",
-        "Linguistics/Family/Twistical.md",
-        "Linguistics/Family/Seemliness.md",
-        "Linguistics/Family/Jargonize.md",
-        "Linguistics/Family/Thread of life.md",
-        "Linguistics/Family/Conceivably.md",
-        "Linguistics/Family/Enlarge.md",
-        "Linguistics/Family/Idealize.md",
-        "Linguistics/Family/'By and large'.md",
-        "Linguistics/Family/Untwist.md",
-        "Linguistics/Family/Ideative.md",
-        "Linguistics/Family/Weaverbird.md",
-        "Linguistics/Family/Twistification.md",
-        "Linguistics/Family/Ideality.md",
-        "Linguistics/Family/Twist tie.md",
-        "Linguistics/Family/Enslavement.md",
-        "Linguistics/Family/Power struggle.md",
-        "Linguistics/Family/Controlling.md",
-        "Linguistics/Family/Tapestried.md",
-        "Linguistics/Family/Inconceivable.md",
-        "Linguistics/Family/Woven.md",
-        "Linguistics/Family/Twisty.md",
-        "Linguistics/Family/Unthread.md",
-        "Linguistics/Family/Enslaver.md",
-        "Linguistics/Family/Inconceivably.md",
-        "Linguistics/Family/Alterative.md",
-        "Linguistics/Family/'In appearance'.md",
-        "Linguistics/Family/Thread lace.md",
-        "Linguistics/Family/Threadlet.md",
-        "Linguistics/Family/Threadiness.md",
-        "Linguistics/Family/Thready.md",
-        "Linguistics/Family/Thread count.md",
-        "Linguistics/Family/Conceptuality.md",
-        "Linguistics/Family/Conceptualistically.md",
-        "Linguistics/Family/Conceptualistic.md",
-        "Linguistics/Family/Conceptual artist.md",
-        "Linguistics/Family/Conceptual art.md",
-        "Linguistics/Family/Conceptive.md",
-        "Linguistics/Family/Conceptional.md",
-        "Linguistics/Family/Conceptible.md",
-        "Linguistics/Family/Mock-heroically.md",
-        "Linguistics/Family/Mock-heroic.md",
-        "Linguistics/Family/Mockage.md",
-        "Linguistics/Family/Control room.md",
-        "Linguistics/Family/Control panel.md",
-        "Linguistics/Family/Control experiment.md",
-        "Linguistics/Family/Controllingly.md",
-        "Linguistics/Family/Controlless.md",
-        "Linguistics/Family/Mockable.md",
-        "Linguistics/Family/Seemer.md",
-        "Linguistics/Family/Conceptualist.md",
-        "Linguistics/Family/Conceptualism.md",
-        "Linguistics/Family/Preconception.md",
-        "Linguistics/Family/Preconceive.md",
-        "Linguistics/Family/Misconception.md",
-        "Linguistics/Family/Misconceive.md",
-        "Linguistics/Family/Conception.md",
-        "Linguistics/Family/Conceive.md",
-        "Linguistics/Family/Controlled experiment.md",
-        "Linguistics/Family/'In excess of'.md",
-        "Linguistics/Family/Basket weave.md",
-        "Linguistics/Family/Plain weave.md",
-        "Linguistics/Family/Unweave.md",
-        "Linguistics/Family/Reweave.md",
-        "Linguistics/Family/Interweave.md",
-        "Linguistics/Family/Weaver.md",
-        "Linguistics/Family/Venerableness.md",
-        "Linguistics/Family/Venerability.md",
-        "Linguistics/Family/Venerably.md",
-        "Linguistics/Family/Venerable.md",
-        "Linguistics/Family/Venerator.md",
-        "Linguistics/Family/Veneration.md",
-        "Linguistics/Family/Scornfully.md",
-        "Linguistics/Family/Scornful.md",
-        "Linguistics/Family/Scorner.md",
-        "Linguistics/Family/'As a matter of principle'.md",
-        "Linguistics/Family/'In principle'.md",
-        "Linguistics/Family/Unprincipled.md",
-        "Linguistics/Family/Principled.md",
-        "Linguistics/Family/Preceptress.md",
-        "Linguistics/Family/Preceptorial.md",
-        "Linguistics/Family/Preceptorship.md",
-        "Linguistics/Family/Preceptor.md",
-        "Linguistics/Family/Preceptive.md",
-        "Linguistics/Family/Self-portrait.md",
-        "Linguistics/Family/Portraiture.md",
-        "Linguistics/Family/Portraitist.md",
-        "Linguistics/Family/Outwear.md",
-        "Linguistics/Family/Self-mockery.md",
-        "Linguistics/Family/Mock-up.md",
-        "Linguistics/Family/Controlment.md",
-        "Linguistics/Family/Controllability.md",
-        "Linguistics/Family/Controllable.md",
-        "Linguistics/Family/Controller.md",
-        "Linguistics/Family/Concept car.md",
-        "Linguistics/Family/Concept album.md",
-        "Linguistics/Family/Preconcept.md",
-        "Linguistics/Family/Conceptualization.md",
-        "Linguistics/Family/Conceptualize.md",
-        "Linguistics/Family/Conceptually.md",
-        "Linguistics/Family/Conceptual.md",
-        "Linguistics/Family/Clutch bag.md",
-        "Linguistics/Family/Clutch.md",
-        "Linguistics/Family/Counterargument.md",
-        "Linguistics/Family/Argumentatively.md",
-        "Linguistics/Family/Argumentative.md",
-        "Linguistics/Family/Argumentation.md",
-        "Linguistics/Family/Unarguably.md",
-        "Linguistics/Family/Unarguable.md",
-        "Linguistics/Family/Arguably.md",
-        "Linguistics/Family/Arguable.md",
-        "Linguistics/Family/Arguer.md",
-        "Linguistics/Family/Argue.md",
-        "Linguistics/Family/Nonappearance.md",
-        "Linguistics/Family/Disappearance.md",
-        "Linguistics/Family/Disappear.md",
-        "Linguistics/Family/Reappearance.md",
-        "Linguistics/Family/Reappear.md",
-        "Linguistics/Family/Appearance.md",
-        "Linguistics/Family/Unaltered.md",
-        "Linguistics/Family/Unalterability.md",
-        "Linguistics/Family/Unalterably.md",
-        "Linguistics/Family/Unalterable.md",
-        "Linguistics/Family/Alterer.md",
-        "Linguistics/Family/Alterably.md",
-        "Linguistics/Family/Alterability.md",
-        "Linguistics/Family/Alterable.md",
-        "Linguistics/Family/Alteration.md",
-        "Linguistics/Family/Allyship.md",
-        "Linguistics/Family/Allied.md",
-        "Linguistics/Family/Alliance.md",
-        "Linguistics/Family/Floutingly.md",
-        "Linguistics/Family/Flouter.md",
-        "Linguistics/Family/Floutingstock.md",
-        "Linguistics/Family/Yielder.md",
-        "Linguistics/Family/Yieldingness.md",
-        "Linguistics/Family/Yielding.md",
-        "Linguistics/Family/Yield to maturity.md",
-        "Linguistics/Family/Yieldingly.md",
-        "Linguistics/Family/Yieldance.md",
-        "Linguistics/Family/Yieldable.md",
-        "Linguistics/Family/Deration.md",
-        "Linguistics/Family/Yield value.md",
-        "Linguistics/Family/Yield table.md",
-        "Linguistics/Family/Yield strength.md",
-        "Linguistics/Family/Yield point.md",
-        "Linguistics/Family/Yield insurance.md",
-        "Linguistics/Family/Yield gene.md",
-        "Linguistics/Family/Unyieldingness.md",
-        "Linguistics/Family/Unyieldingly.md",
-        "Linguistics/Family/Unyielding.md",
-        "Linguistics/Family/Unyielded.md",
-        "Linguistics/Family/Rationer.md",
-        "Linguistics/Family/Rationable.md",
-        "Linguistics/Family/Ration.md",
-        "Linguistics/Family/Ration stamp.md",
-        "Linguistics/Family/'Ration out'.md",
-        "Linguistics/Family/Ration coupon.md",
-        "Linguistics/Family/Ration card.md",
-        "Linguistics/Family/Ration book.md",
-        "Linguistics/Family/Derationing.md"
+        "Linguistics/Categories/Comparison/Additive comparison.md",
+        "Linguistics/Categories/Comparison/Analogy.md",
+        "Linguistics/Categories/Comparison/Basis & standard.md",
+        "Linguistics/Categories/Comparison/Benchmark.md",
+        "Linguistics/Categories/Comparison/Comparing degrees.md",
+        "Linguistics/Categories/Comparison/Comparing quantities.md",
+        "Linguistics/Categories/Comparison/Comparison.md",
+        "Linguistics/Categories/Comparison/Contrast in language.md",
+        "Linguistics/Categories/Comparison/Counterpoint.md",
+        "Linguistics/Categories/Comparison/Criterion.md",
+        "Linguistics/Categories/Comparison/Difference & distinction.md",
+        "Linguistics/Categories/Comparison/Dissimilarity.md",
+        "Linguistics/Categories/Comparison/Distinguishing features.md",
+        "Linguistics/Categories/Comparison/Equal & unequal quantities.md",
+        "Linguistics/Categories/Comparison/Equal degree.md",
+        "Linguistics/Categories/Comparison/Equivalence.md",
+        "Linguistics/Categories/Comparison/Greater or lesser degree.md",
+        "Linguistics/Categories/Comparison/Identity.md",
+        "Linguistics/Categories/Comparison/Identity, similarity & equivalence.md",
+        "Linguistics/Categories/Comparison/Juxtaposition.md",
+        "Linguistics/Categories/Comparison/Multiplicative comparison.md",
+        "Linguistics/Categories/Comparison/No perceptible difference.md",
+        "Linguistics/Categories/Comparison/Opposition.md",
+        "Linguistics/Categories/Comparison/Ordering.md",
+        "Linguistics/Categories/Comparison/Reference.md",
+        "Linguistics/Categories/Comparison/Resemblance.md",
+        "Linguistics/Categories/Comparison/Shared features.md",
+        "Linguistics/Categories/Comparison/Superlative.md"
       ],
       "sortOrder": "custom"
     },
-    "Linguistics/Images": {
+    "Linguistics/Categories/Language & Reasoning": {
       "children": [
-        "Linguistics/Images/Luck.png"
+        "Linguistics/Categories/Language & Reasoning/Cause, effect & purpose.md",
+        "Linguistics/Categories/Language & Reasoning/Classification & composition.md",
+        "Linguistics/Categories/Language & Reasoning/Communication.md",
+        "Linguistics/Categories/Language & Reasoning/Concession.md",
+        "Linguistics/Categories/Language & Reasoning/Language & Reasoning.md",
+        "Linguistics/Categories/Language & Reasoning/Logic & inference.md",
+        "Linguistics/Categories/Language & Reasoning/Organizing a message.md",
+        "Linguistics/Categories/Language & Reasoning/Possibility & necessity.md",
+        "Linguistics/Categories/Language & Reasoning/Presence & absence.md",
+        "Linguistics/Categories/Language & Reasoning/Reasoning & connections.md",
+        "Linguistics/Categories/Language & Reasoning/Reference & description.md",
+        "Linguistics/Categories/Language & Reasoning/Reference & grammar.md",
+        "Linguistics/Categories/Language & Reasoning/Sources & evidence.md",
+        "Linguistics/Categories/Language & Reasoning/Speech acts.md",
+        "Linguistics/Categories/Language & Reasoning/Words, texts & expression.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Linguistics/Categories/Life & Mind": {
+      "children": [
+        "Linguistics/Categories/Life & Mind/Body & health.md",
+        "Linguistics/Categories/Life & Mind/Character & disposition.md",
+        "Linguistics/Categories/Life & Mind/Desire & hope.md",
+        "Linguistics/Categories/Life & Mind/Emotion.md",
+        "Linguistics/Categories/Life & Mind/Feelings, desires & character.md",
+        "Linguistics/Categories/Life & Mind/Life & Mind.md",
+        "Linguistics/Categories/Life & Mind/Life processes.md",
+        "Linguistics/Categories/Life & Mind/Living things & the body.md",
+        "Linguistics/Categories/Life & Mind/Organisms & species.md",
+        "Linguistics/Categories/Life & Mind/Perception & attention.md",
+        "Linguistics/Categories/Life & Mind/Perception & thought.md",
+        "Linguistics/Categories/Life & Mind/Sorrow.md",
+        "Linguistics/Categories/Life & Mind/Thought & knowledge.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Linguistics/Categories/Natural Environment": {
+      "children": [
+        "Linguistics/Categories/Natural Environment/Air temperature & moisture.md",
+        "Linguistics/Categories/Natural Environment/Coasts & shorelines.md",
+        "Linguistics/Categories/Natural Environment/Dry & cold habitats.md",
+        "Linguistics/Categories/Natural Environment/Earth materials & processes.md",
+        "Linguistics/Categories/Natural Environment/Flowing water.md",
+        "Linguistics/Categories/Natural Environment/High ground.md",
+        "Linguistics/Categories/Natural Environment/Land extending into water.md",
+        "Linguistics/Categories/Natural Environment/Land surrounded by water.md",
+        "Linguistics/Categories/Natural Environment/Landforms.md",
+        "Linguistics/Categories/Natural Environment/Landscapes & habitats.md",
+        "Linguistics/Categories/Natural Environment/Level ground.md",
+        "Linguistics/Categories/Natural Environment/Long-term climate.md",
+        "Linguistics/Categories/Natural Environment/Low ground.md",
+        "Linguistics/Categories/Natural Environment/Marine waters.md",
+        "Linguistics/Categories/Natural Environment/Narrow passages.md",
+        "Linguistics/Categories/Natural Environment/Natural Environment.md",
+        "Linguistics/Categories/Natural Environment/Physical geography.md",
+        "Linguistics/Categories/Natural Environment/Precipitation.md",
+        "Linguistics/Categories/Natural Environment/Relief.md",
+        "Linguistics/Categories/Natural Environment/Roughness.md",
+        "Linguistics/Categories/Natural Environment/Seasonal patterns.md",
+        "Linguistics/Categories/Natural Environment/Seasons & climate.md",
+        "Linguistics/Categories/Natural Environment/Sky & space.md",
+        "Linguistics/Categories/Natural Environment/Sky & visibility.md",
+        "Linguistics/Categories/Natural Environment/Slope.md",
+        "Linguistics/Categories/Natural Environment/Standing inland water.md",
+        "Linguistics/Categories/Natural Environment/Terrain & relief.md",
+        "Linguistics/Categories/Natural Environment/Vegetation cover.md",
+        "Linguistics/Categories/Natural Environment/Water extending into land.md",
+        "Linguistics/Categories/Natural Environment/Water features.md",
+        "Linguistics/Categories/Natural Environment/Weather & climate.md",
+        "Linguistics/Categories/Natural Environment/Weather conditions.md",
+        "Linguistics/Categories/Natural Environment/Weather events.md",
+        "Linguistics/Categories/Natural Environment/Wetlands.md",
+        "Linguistics/Categories/Natural Environment/Wind.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Linguistics/Categories/Objects & Activities": {
+      "children": [
+        "Linguistics/Categories/Objects & Activities/Actions, methods & goals.md",
+        "Linguistics/Categories/Objects & Activities/Borrowing & lending.md",
+        "Linguistics/Categories/Objects & Activities/Built places & transport.md",
+        "Linguistics/Categories/Objects & Activities/Food, clothing & routines.md",
+        "Linguistics/Categories/Objects & Activities/Furniture & belongings.md",
+        "Linguistics/Categories/Objects & Activities/Giving & receiving.md",
+        "Linguistics/Categories/Objects & Activities/Goals, effort & results.md",
+        "Linguistics/Categories/Objects & Activities/Handling & making.md",
+        "Linguistics/Categories/Objects & Activities/Method & means.md",
+        "Linguistics/Categories/Objects & Activities/Objects & Activities.md",
+        "Linguistics/Categories/Objects & Activities/Operation & settings.md",
+        "Linguistics/Categories/Objects & Activities/Ownership.md",
+        "Linguistics/Categories/Objects & Activities/Places, objects & daily life.md",
+        "Linguistics/Categories/Objects & Activities/Possession & transfer.md",
+        "Linguistics/Categories/Objects & Activities/Tools & technology.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Linguistics/Categories/People & Society": {
+      "children": [
+        "Linguistics/Categories/People & Society/Arts & creative works.md",
+        "Linguistics/Categories/People & Society/Authority & control.md",
+        "Linguistics/Categories/People & Society/Beliefs & customs.md",
+        "Linguistics/Categories/People & Society/Cooperation & conflict.md",
+        "Linguistics/Categories/People & Society/Obligation & accountability.md",
+        "Linguistics/Categories/People & Society/People & Society.md",
+        "Linguistics/Categories/People & Society/Power, law & responsibility.md",
+        "Linguistics/Categories/People & Society/Relationships & groups.md",
+        "Linguistics/Categories/People & Society/Relationships & interaction.md",
+        "Linguistics/Categories/People & Society/Rules & permission.md",
+        "Linguistics/Categories/People & Society/Trade & resources.md",
+        "Linguistics/Categories/People & Society/Values & moral judgment.md",
+        "Linguistics/Categories/People & Society/Values, culture & arts.md",
+        "Linguistics/Categories/People & Society/Work, learning & exchange.md",
+        "Linguistics/Categories/People & Society/Work, learning & institutions.md",
+        "Linguistics/Categories/People & Society/Wrongdoing & consequences.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Linguistics/Categories/Physical Properties": {
+      "children": [
+        "Linguistics/Categories/Physical Properties/Appearance.md",
+        "Linguistics/Categories/Physical Properties/Area.md",
+        "Linguistics/Categories/Physical Properties/Color & lightness.md",
+        "Linguistics/Categories/Physical Properties/Composition & state.md",
+        "Linguistics/Categories/Physical Properties/Contours.md",
+        "Linguistics/Categories/Physical Properties/Corners & edges.md",
+        "Linguistics/Categories/Physical Properties/Density (matter).md",
+        "Linguistics/Categories/Physical Properties/Flat shapes.md",
+        "Linguistics/Categories/Physical Properties/Grain.md",
+        "Linguistics/Categories/Physical Properties/Grip.md",
+        "Linguistics/Categories/Physical Properties/Linear dimensions.md",
+        "Linguistics/Categories/Physical Properties/Luster.md",
+        "Linguistics/Categories/Physical Properties/Mass & weight.md",
+        "Linguistics/Categories/Physical Properties/Matter & its properties.md",
+        "Linguistics/Categories/Physical Properties/Overall size.md",
+        "Linguistics/Categories/Physical Properties/Pattern.md",
+        "Linguistics/Categories/Physical Properties/Physical Properties.md",
+        "Linguistics/Categories/Physical Properties/Response to force.md",
+        "Linguistics/Categories/Physical Properties/Shape & form.md",
+        "Linguistics/Categories/Physical Properties/Size & dimensions.md",
+        "Linguistics/Categories/Physical Properties/Smell.md",
+        "Linguistics/Categories/Physical Properties/Smoothness.md",
+        "Linguistics/Categories/Physical Properties/Solid forms.md",
+        "Linguistics/Categories/Physical Properties/Sound.md",
+        "Linguistics/Categories/Physical Properties/Sound, taste & smell.md",
+        "Linguistics/Categories/Physical Properties/Taste.md",
+        "Linguistics/Categories/Physical Properties/Temperature.md",
+        "Linguistics/Categories/Physical Properties/Texture & grip.md",
+        "Linguistics/Categories/Physical Properties/Transparency.md",
+        "Linguistics/Categories/Physical Properties/Volume & capacity.md",
+        "Linguistics/Categories/Physical Properties/Elasticity.md",
+        "Linguistics/Categories/Physical Properties/Brittleness & toughness.md",
+        "Linguistics/Categories/Physical Properties/Flexibility.md",
+        "Linguistics/Categories/Physical Properties/Depth.md",
+        "Linguistics/Categories/Physical Properties/Hardness.md",
+        "Linguistics/Categories/Physical Properties/Height.md",
+        "Linguistics/Categories/Physical Properties/Width.md",
+        "Linguistics/Categories/Physical Properties/Physical state.md",
+        "Linguistics/Categories/Physical Properties/Thickness.md",
+        "Linguistics/Categories/Physical Properties/Material.md",
+        "Linguistics/Categories/Physical Properties/Length.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Linguistics/Categories/Quantity & Measurement": {
+      "children": [
+        "Linguistics/Categories/Quantity & Measurement/A small amount.md",
+        "Linguistics/Categories/Quantity & Measurement/A small number.md",
+        "Linguistics/Categories/Quantity & Measurement/Abundance.md",
+        "Linguistics/Categories/Quantity & Measurement/Addition.md",
+        "Linguistics/Categories/Quantity & Measurement/Addition & subtraction.md",
+        "Linguistics/Categories/Quantity & Measurement/Approximation.md",
+        "Linguistics/Categories/Quantity & Measurement/Arithmetic operations.md",
+        "Linguistics/Categories/Quantity & Measurement/Bounds & precision.md",
+        "Linguistics/Categories/Quantity & Measurement/Cardinal numbers.md",
+        "Linguistics/Categories/Quantity & Measurement/Counting & measuring.md",
+        "Linguistics/Categories/Quantity & Measurement/Deficiency.md",
+        "Linguistics/Categories/Quantity & Measurement/Degree & intensity.md",
+        "Linguistics/Categories/Quantity & Measurement/Degree, intensity & completeness.md",
+        "Linguistics/Categories/Quantity & Measurement/Division.md",
+        "Linguistics/Categories/Quantity & Measurement/Equal ratios.md",
+        "Linguistics/Categories/Quantity & Measurement/Exactness.md",
+        "Linguistics/Categories/Quantity & Measurement/Excess.md",
+        "Linguistics/Categories/Quantity & Measurement/Extent of completion.md",
+        "Linguistics/Categories/Quantity & Measurement/Fractions.md",
+        "Linguistics/Categories/Quantity & Measurement/General quantifiers.md",
+        "Linguistics/Categories/Quantity & Measurement/Inclusive lower bound.md",
+        "Linguistics/Categories/Quantity & Measurement/Inclusive upper bound.md",
+        "Linguistics/Categories/Quantity & Measurement/Indefinite number.md",
+        "Linguistics/Categories/Quantity & Measurement/Individuals & pairs.md",
+        "Linguistics/Categories/Quantity & Measurement/Just below or above.md",
+        "Linguistics/Categories/Quantity & Measurement/Multiplication.md",
+        "Linguistics/Categories/Quantity & Measurement/Multiplication & division.md",
+        "Linguistics/Categories/Quantity & Measurement/Near a value.md",
+        "Linguistics/Categories/Quantity & Measurement/Number & amount.md",
+        "Linguistics/Categories/Quantity & Measurement/Part to part.md",
+        "Linguistics/Categories/Quantity & Measurement/Part to whole.md",
+        "Linguistics/Categories/Quantity & Measurement/Parts, ratios & proportions.md",
+        "Linguistics/Categories/Quantity & Measurement/Per unit.md",
+        "Linguistics/Categories/Quantity & Measurement/Percentages.md",
+        "Linguistics/Categories/Quantity & Measurement/Quantity & Measurement.md",
+        "Linguistics/Categories/Quantity & Measurement/Ratios & rates.md",
+        "Linguistics/Categories/Quantity & Measurement/Reading a scale.md",
+        "Linguistics/Categories/Quantity & Measurement/Share of a whole.md",
+        "Linguistics/Categories/Quantity & Measurement/Strict bounds.md",
+        "Linguistics/Categories/Quantity & Measurement/Subtraction.md",
+        "Linguistics/Categories/Quantity & Measurement/Sufficiency.md",
+        "Linguistics/Categories/Quantity & Measurement/Sufficiency & excess.md",
+        "Linguistics/Categories/Quantity & Measurement/Unit conversion.md",
+        "Linguistics/Categories/Quantity & Measurement/Units & scales.md",
+        "Linguistics/Categories/Quantity & Measurement/Unspecified amount.md",
+        "Linguistics/Categories/Quantity & Measurement/Whole & part.md",
+        "Linguistics/Categories/Quantity & Measurement/With either noun type.md",
+        "Linguistics/Categories/Quantity & Measurement/With mass nouns.md",
+        "Linguistics/Categories/Quantity & Measurement/With plural count nouns.md",
+        "Linguistics/Categories/Quantity & Measurement/Equal grouping.md",
+        "Linguistics/Categories/Quantity & Measurement/Equal sharing.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Linguistics/Categories/Space & Movement": {
+      "children": [
+        "Linguistics/Categories/Space & Movement/Arrangement & orientation.md",
+        "Linguistics/Categories/Space & Movement/Contact & support.md",
+        "Linguistics/Categories/Space & Movement/Containment & boundaries.md",
+        "Linguistics/Categories/Space & Movement/Destination.md",
+        "Linguistics/Categories/Space & Movement/Direction.md",
+        "Linguistics/Categories/Space & Movement/Distribution.md",
+        "Linguistics/Categories/Space & Movement/Manner & speed of movement.md",
+        "Linguistics/Categories/Space & Movement/Movement.md",
+        "Linguistics/Categories/Space & Movement/Origin.md",
+        "Linguistics/Categories/Space & Movement/Path & route.md",
+        "Linguistics/Categories/Space & Movement/Position.md",
+        "Linguistics/Categories/Space & Movement/Position along an axis.md",
+        "Linguistics/Categories/Space & Movement/Proximity & distance.md",
+        "Linguistics/Categories/Space & Movement/Reach & limits.md",
+        "Linguistics/Categories/Space & Movement/Space & Movement.md",
+        "Linguistics/Categories/Space & Movement/Spatial extent.md",
+        "Linguistics/Categories/Space & Movement/Travel on board.md",
+        "Linguistics/Categories/Space & Movement/Curving around.md",
+        "Linguistics/Categories/Space & Movement/Following a line.md",
+        "Linguistics/Categories/Space & Movement/Relative to a center.md",
+        "Linguistics/Categories/Space & Movement/Crossing.md",
+        "Linguistics/Categories/Space & Movement/Relative to a target.md",
+        "Linguistics/Categories/Space & Movement/Front, back & side.md",
+        "Linguistics/Categories/Space & Movement/Manner.md",
+        "Linguistics/Categories/Space & Movement/Vertical motion.md",
+        "Linguistics/Categories/Space & Movement/Travel speed.md",
+        "Linguistics/Categories/Space & Movement/Leaving an enclosure or surface.md",
+        "Linguistics/Categories/Space & Movement/Ending inside or on a surface.md",
+        "Linguistics/Categories/Space & Movement/Point of arrival.md",
+        "Linguistics/Categories/Space & Movement/Passing above or below.md",
+        "Linguistics/Categories/Space & Movement/Starting place.md",
+        "Linguistics/Categories/Space & Movement/Passing a landmark.md",
+        "Linguistics/Categories/Space & Movement/Intermediate point.md",
+        "Linguistics/Categories/Space & Movement/Traversing an interior.md",
+        "Linguistics/Categories/Space & Movement/Stated distance.md",
+        "Linguistics/Categories/Space & Movement/Remoteness.md",
+        "Linguistics/Categories/Space & Movement/Nearness.md",
+        "Linguistics/Categories/Space & Movement/Front & back.md",
+        "Linguistics/Categories/Space & Movement/Adjacency.md",
+        "Linguistics/Categories/Space & Movement/Lower.md",
+        "Linguistics/Categories/Space & Movement/Vertical position.md",
+        "Linguistics/Categories/Space & Movement/Far side.md",
+        "Linguistics/Categories/Space & Movement/Boundary.md",
+        "Linguistics/Categories/Space & Movement/Within a group or surroundings.md",
+        "Linguistics/Categories/Space & Movement/Exterior.md",
+        "Linguistics/Categories/Space & Movement/Interior.md",
+        "Linguistics/Categories/Space & Movement/Spanning both sides.md",
+        "Linguistics/Categories/Space & Movement/Between landmarks.md",
+        "Linguistics/Categories/Space & Movement/Position & facing.md",
+        "Linguistics/Categories/Space & Movement/Leaning or pressing.md",
+        "Linguistics/Categories/Space & Movement/Higher.md",
+        "Linguistics/Categories/Space & Movement/Top surface.md",
+        "Linguistics/Categories/Space & Movement/Horizontal position.md",
+        "Linguistics/Categories/Space & Movement/Surface contact & separation.md",
+        "Linguistics/Categories/Space & Movement/Left & right.md",
+        "Linguistics/Categories/Space & Movement/Location & viewpoint.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Linguistics/Categories/Time": {
+      "children": [
+        "Linguistics/Categories/Time/Alternating days.md",
+        "Linguistics/Categories/Time/Boundaries & duration.md",
+        "Linguistics/Categories/Time/Bounded interval.md",
+        "Linguistics/Categories/Time/Calendar intervals.md",
+        "Linguistics/Categories/Time/Clock & calendar.md",
+        "Linguistics/Categories/Time/Coinciding moments.md",
+        "Linguistics/Categories/Time/Continuity & permanence.md",
+        "Linguistics/Categories/Time/Count & repetition.md",
+        "Linguistics/Categories/Time/Deadline.md",
+        "Linguistics/Categories/Time/Duration.md",
+        "Linguistics/Categories/Time/Earlier & later.md",
+        "Linguistics/Categories/Time/End of an interval.md",
+        "Linguistics/Categories/Time/Expected duration.md",
+        "Linguistics/Categories/Time/Frequency.md",
+        "Linguistics/Categories/Time/Future.md",
+        "Linguistics/Categories/Time/Gap between events.md",
+        "Linguistics/Categories/Time/Gaps in an activity.md",
+        "Linguistics/Categories/Time/Historical time.md",
+        "Linguistics/Categories/Time/Last step & eventual outcome.md",
+        "Linguistics/Categories/Time/Later step.md",
+        "Linguistics/Categories/Time/Locating an event.md",
+        "Linguistics/Categories/Time/Next step.md",
+        "Linguistics/Categories/Time/Opening.md",
+        "Linguistics/Categories/Time/Overlapping events.md",
+        "Linguistics/Categories/Time/Part or all of an interval.md",
+        "Linguistics/Categories/Time/Past.md",
+        "Linguistics/Categories/Time/Periodicity.md",
+        "Linguistics/Categories/Time/Present.md",
+        "Linguistics/Categories/Time/Recurrence.md",
+        "Linguistics/Categories/Time/Regularity.md",
+        "Linguistics/Categories/Time/Relations between events.md",
+        "Linguistics/Categories/Time/Relative to now.md",
+        "Linguistics/Categories/Time/Sequence & chronology.md",
+        "Linguistics/Categories/Time/Simultaneity & overlap.md",
+        "Linguistics/Categories/Time/Start.md",
+        "Linguistics/Categories/Time/Time.md",
+        "Linguistics/Categories/Time/Timing & punctuality.md",
+        "Linguistics/Categories/Time/Distant future.md",
+        "Linguistics/Categories/Time/Near future.md",
+        "Linguistics/Categories/Time/Recent past.md",
+        "Linguistics/Categories/Time/Distant past.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Linguistics/Words": {
+      "children": [
+        "Linguistics/Words/grief.md",
+        "Linguistics/Words/grieve.md",
+        "Linguistics/Words/grieving.md"
       ],
       "sortOrder": "custom"
     },
     "MatheMagics": {
       "children": [
         "MatheMagics/μαθηματικά.md",
+        "MatheMagics/Arithmetic",
+        "MatheMagics/Discrete Mathematics",
+        "MatheMagics/Probability & Statistics",
+        "MatheMagics/Algebra",
         "MatheMagics/Logic & Set Theory",
-        "MatheMagics/Combinatorics",
         "MatheMagics/Geometry",
         "MatheMagics/Number Theory",
         "MatheMagics/Real Analysis",
@@ -740,21 +1409,53 @@
       ],
       "sortOrder": "custom"
     },
-    "MatheMagics/Combinatorics": {
+    "MatheMagics/Algebra": {
       "children": [
-        "MatheMagics/Combinatorics/COMBINATORICS.md"
+        "MatheMagics/Algebra/ALGEBRA.md",
+        "MatheMagics/Algebra/Linear Algebra",
+        "MatheMagics/Algebra/Abstract Algebra"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Algebra/Abstract Algebra": {
+      "children": [
+        "MatheMagics/Algebra/Abstract Algebra/ABSTRACT ALGEBRA.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Algebra/Linear Algebra": {
+      "children": [
+        "MatheMagics/Algebra/Linear Algebra/LINEAR ALGEBRA.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Arithmetic": {
+      "children": [
+        "MatheMagics/Arithmetic/ARITHMETIC.md"
       ],
       "sortOrder": "custom"
     },
     "MatheMagics/Computation": {
       "children": [
         "MatheMagics/Computation/COMPUTATION.md",
+        "MatheMagics/Computation/Numerical Methods",
         "MatheMagics/Computation/Software"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Computation/Numerical Methods": {
+      "children": [
+        "MatheMagics/Computation/Numerical Methods/NUMERICAL METHODS.md"
       ],
       "sortOrder": "custom"
     },
     "MatheMagics/Computation/Software": {
       "children": [
+        "MatheMagics/Computation/Software/Mathematica.md",
+        "MatheMagics/Computation/Software/Version Control.md",
+        "MatheMagics/Computation/Software/OS (Operating System).md",
+        "MatheMagics/Computation/Software/IDE (Integrated Development Environment).md",
+        "MatheMagics/Computation/Software/Math Software.md",
         "MatheMagics/Computation/Software/Software.md",
         "MatheMagics/Computation/Software/Operational protocols.md",
         "MatheMagics/Computation/Software/Python.md",
@@ -765,11 +1466,31 @@
       ],
       "sortOrder": "custom"
     },
+    "MatheMagics/Discrete Mathematics": {
+      "children": [
+        "MatheMagics/Discrete Mathematics/DISCRETE MATHEMATICS.md",
+        "MatheMagics/Discrete Mathematics/Combinatorics"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Discrete Mathematics/Combinatorics": {
+      "children": [
+        "MatheMagics/Discrete Mathematics/Combinatorics/COMBINATORICS.md"
+      ],
+      "sortOrder": "custom"
+    },
     "MatheMagics/Geometry": {
       "children": [
         "MatheMagics/Geometry/GEOMETRY.md",
+        "MatheMagics/Geometry/Coordinate",
         "MatheMagics/Geometry/Euclidean",
         "MatheMagics/Geometry/Hyperbolic"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Geometry/Coordinate": {
+      "children": [
+        "MatheMagics/Geometry/Coordinate/Coordinate geometry.md"
       ],
       "sortOrder": "custom"
     },
@@ -1164,8 +1885,26 @@
     "MatheMagics/Operations research": {
       "children": [
         "MatheMagics/Operations research/OPERATIONS RESEARCH.md",
-        "MatheMagics/Operations research/Supply Chain Management.md",
-        "MatheMagics/Operations research/Supply Chain Logistics.md"
+        "MatheMagics/Operations research/Supply Chain Management",
+        "MatheMagics/Operations research/Supply Chain Logistics"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Operations research/Supply Chain Logistics": {
+      "children": [
+        "MatheMagics/Operations research/Supply Chain Logistics/Supply Chain Logistics.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Operations research/Supply Chain Management": {
+      "children": [
+        "MatheMagics/Operations research/Supply Chain Management/Supply Chain Management.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Probability & Statistics": {
+      "children": [
+        "MatheMagics/Probability & Statistics/PROBABILITY AND STATISTSICS.md"
       ],
       "sortOrder": "custom"
     },
@@ -1184,28 +1923,49 @@
     "MatheMagics/Real Analysis/Calculus": {
       "children": [
         "MatheMagics/Real Analysis/Calculus/CALCULUS.md",
-        "MatheMagics/Real Analysis/Calculus/Lists"
+        "MatheMagics/Real Analysis/Calculus/Calculus 1",
+        "MatheMagics/Real Analysis/Calculus/Calculus 3"
       ],
       "sortOrder": "custom"
     },
-    "MatheMagics/Real Analysis/Calculus/Lists": {
+    "MatheMagics/Real Analysis/Calculus/Calculus 1": {
       "children": [
-        "MatheMagics/Real Analysis/Calculus/Lists/Summary (calculus) 1.md",
-        "MatheMagics/Real Analysis/Calculus/Lists/Lists (Calculus).md",
-        "MatheMagics/Real Analysis/Calculus/Lists/Integrals (hyperbolic).md",
-        "MatheMagics/Real Analysis/Calculus/Lists/Derivatives (hyperbolic).md",
-        "MatheMagics/Real Analysis/Calculus/Lists/Derivatives (list).md",
-        "MatheMagics/Real Analysis/Calculus/Lists/Integrals (list).md",
-        "MatheMagics/Real Analysis/Calculus/Lists/Exercises, derivatives and integrals.md"
+        "MatheMagics/Real Analysis/Calculus/Calculus 1/Calculus 1.md",
+        "MatheMagics/Real Analysis/Calculus/Calculus 1/Continuity (calculus 1).md",
+        "MatheMagics/Real Analysis/Calculus/Calculus 1/Limits (Calculus 1).md",
+        "MatheMagics/Real Analysis/Calculus/Calculus 1/Lists"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Real Analysis/Calculus/Calculus 1/Lists": {
+      "children": [
+        "MatheMagics/Real Analysis/Calculus/Calculus 1/Lists/Summary (calculus 1).md",
+        "MatheMagics/Real Analysis/Calculus/Calculus 1/Lists/Lists (Calculus 1).md",
+        "MatheMagics/Real Analysis/Calculus/Calculus 1/Lists/Integrals (hyperbolic).md",
+        "MatheMagics/Real Analysis/Calculus/Calculus 1/Lists/Derivatives (hyperbolic).md",
+        "MatheMagics/Real Analysis/Calculus/Calculus 1/Lists/Derivatives (list).md",
+        "MatheMagics/Real Analysis/Calculus/Calculus 1/Lists/Integrals (list).md",
+        "MatheMagics/Real Analysis/Calculus/Calculus 1/Lists/Exercises, derivatives and integrals.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Real Analysis/Calculus/Calculus 3": {
+      "children": [
+        "MatheMagics/Real Analysis/Calculus/Calculus 3/Calculus 3.md"
       ],
       "sortOrder": "custom"
     },
     "MatheMagics/Real Analysis/Elementary functions (1D)": {
       "children": [
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Elementary functions.md",
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Trigonometric functions",
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Transcendental functions",
+        "MatheMagics/Real Analysis/Elementary functions (1D)/The sgn function",
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Step functions",
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Piecewise functions",
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Algebraic functions",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value",
-        "MatheMagics/Real Analysis/Elementary functions (1D)/Inequalities",
-        "MatheMagics/Real Analysis/Elementary functions (1D)/The sgn function.md",
-        "MatheMagics/Real Analysis/Elementary functions (1D)/Trigonometric functions.md"
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Inequalities"
       ],
       "sortOrder": "custom"
     },
@@ -1214,12 +1974,8 @@
         "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Absolute value.md",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Absolute value & inequalities.md",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Basic properties (absolute value).md",
-        "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Basic properties(integers, inequalities).md",
-        "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Ceiling function.md",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Chained inequalities (absolute value).md",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Definitions (absolute value).md",
-        "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Floor function.md",
-        "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Elementary functions.md",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Multiplicative & fractional properties.md",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Power properties (absolute value).md",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Proof (properties absolute value, inequalities).md",
@@ -1228,15 +1984,23 @@
         "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Proofs (properties absolute value, multiplicative & fractional).md",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Proofs (properties absolute value, powers).md",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Properties (absolute value).md",
-        "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Properties (the sgn function).md",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Reverse triangle (symmetric).md",
-        "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Step functions.md",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Triangle inequalities & distance properties.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Real Analysis/Elementary functions (1D)/Algebraic functions": {
+      "children": [
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Algebraic functions/Algebraic functions.md",
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Algebraic functions/Polynomial functions.md",
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Algebraic functions/Radical functions.md",
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Algebraic functions/Rational functions.md"
       ],
       "sortOrder": "custom"
     },
     "MatheMagics/Real Analysis/Elementary functions (1D)/Inequalities": {
       "children": [
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Inequalities/Basic properties(integers, inequalities).md",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Inequalities/‹ (less than).md",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Inequalities/› (greater than).md",
         "MatheMagics/Real Analysis/Elementary functions (1D)/Inequalities/› & ‹ (Greater than & less than).md",
@@ -1334,8 +2098,44 @@
       ],
       "sortOrder": "custom"
     },
+    "MatheMagics/Real Analysis/Elementary functions (1D)/Piecewise functions": {
+      "children": [
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Piecewise functions/Piecewise functions.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Real Analysis/Elementary functions (1D)/Step functions": {
+      "children": [
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Step functions/Ceiling function.md",
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Step functions/Floor function.md",
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Step functions/Step functions.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Real Analysis/Elementary functions (1D)/The sgn function": {
+      "children": [
+        "MatheMagics/Real Analysis/Elementary functions (1D)/The sgn function/Properties (the sgn function).md",
+        "MatheMagics/Real Analysis/Elementary functions (1D)/The sgn function/The sgn function.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Real Analysis/Elementary functions (1D)/Transcendental functions": {
+      "children": [
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Transcendental functions/Exponential functions.md",
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Transcendental functions/Logarithmic functions.md",
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Transcendental functions/Transcendental functions.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "MatheMagics/Real Analysis/Elementary functions (1D)/Trigonometric functions": {
+      "children": [
+        "MatheMagics/Real Analysis/Elementary functions (1D)/Trigonometric functions/Trigonometric functions.md"
+      ],
+      "sortOrder": "custom"
+    },
     "MatheMagics/Real Analysis/Pending (real analysis)": {
       "children": [
+        "MatheMagics/Real Analysis/Pending (real analysis)/Untitled.md",
         "MatheMagics/Real Analysis/Pending (real analysis)/Inequalities' abstracts.md"
       ],
       "sortOrder": "custom"

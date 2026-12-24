@@ -54,19 +54,8 @@
       ]
     },
     "Linguistics": {
-      "icon": "lucide-languages"
-    },
-    "Linguistics/Categories": {
-      "icon": "🧭"
-    },
-    "Linguistics/Entries": {
-      "icon": "📖"
-    },
-    "Linguistics/Family": {
-      "icon": "🌿"
-    },
-    "Linguistics/Images": {
-      "icon": "🖼️"
+      "icon": "lucide-languages",
+      "color": "pink"
     },
     "MatheMagics": {
       "icon": "lucide-move-3d",
@@ -84,17 +73,17 @@
         "5b27a0b7ae38890b"
       ]
     },
-    "MatheMagics/Combinatorics": {
-      "icon": "🧩",
-      "unsynced": [
-        "5b27a0b7ae38890b",
-        "/storage/emulated/0/Documents"
-      ]
-    },
     "MatheMagics/Computation": {
       "icon": "🖥️",
       "unsynced": [
         "aa2c3c88cf4aeb7c",
+        "5b27a0b7ae38890b",
+        "/storage/emulated/0/Documents"
+      ]
+    },
+    "MatheMagics/Discrete Mathematics/Combinatorics": {
+      "icon": "🧩",
+      "unsynced": [
         "5b27a0b7ae38890b",
         "/storage/emulated/0/Documents"
       ]
@@ -210,6 +199,206 @@
   },
   "fileRules": [],
   "folderRules": [
+    {
+      "id": "mAlgb",
+      "name": "MatheMagics · Algebra",
+      "match": "any",
+      "conditions": [
+        {
+          "source": "path",
+          "operator": "is",
+          "value": "MatheMagics/Algebra"
+        },
+        {
+          "source": "path",
+          "operator": "startsWith",
+          "value": "MatheMagics/Algebra/"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-variable",
+      "color": "#675FDD"
+    },
+    {
+      "id": "mArth",
+      "name": "MatheMagics · Arithmetic",
+      "match": "any",
+      "conditions": [
+        {
+          "source": "path",
+          "operator": "is",
+          "value": "MatheMagics/Arithmetic"
+        },
+        {
+          "source": "path",
+          "operator": "startsWith",
+          "value": "MatheMagics/Arithmetic/"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-calculator",
+      "color": "#44852D"
+    },
+    {
+      "id": "mComp",
+      "name": "MatheMagics · Computation",
+      "match": "any",
+      "conditions": [
+        {
+          "source": "path",
+          "operator": "is",
+          "value": "MatheMagics/Computation"
+        },
+        {
+          "source": "path",
+          "operator": "startsWith",
+          "value": "MatheMagics/Computation/"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-cpu",
+      "color": "#0083A1"
+    },
+    {
+      "id": "mDisc",
+      "name": "MatheMagics · Discrete Mathematics",
+      "match": "any",
+      "conditions": [
+        {
+          "source": "path",
+          "operator": "is",
+          "value": "MatheMagics/Discrete Mathematics"
+        },
+        {
+          "source": "path",
+          "operator": "startsWith",
+          "value": "MatheMagics/Discrete Mathematics/"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-waypoints",
+      "color": "#C53985"
+    },
+    {
+      "id": "mGeom",
+      "name": "MatheMagics · Geometry",
+      "match": "any",
+      "conditions": [
+        {
+          "source": "path",
+          "operator": "is",
+          "value": "MatheMagics/Geometry"
+        },
+        {
+          "source": "path",
+          "operator": "startsWith",
+          "value": "MatheMagics/Geometry/"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-drafting-compass",
+      "color": "#9850CB"
+    },
+    {
+      "id": "mLogi",
+      "name": "MatheMagics · Logic & Set Theory",
+      "match": "any",
+      "conditions": [
+        {
+          "source": "path",
+          "operator": "is",
+          "value": "MatheMagics/Logic & Set Theory"
+        },
+        {
+          "source": "path",
+          "operator": "startsWith",
+          "value": "MatheMagics/Logic & Set Theory/"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-braces",
+      "color": "#CE414B"
+    },
+    {
+      "id": "mNmbr",
+      "name": "MatheMagics · Number Theory",
+      "match": "any",
+      "conditions": [
+        {
+          "source": "path",
+          "operator": "is",
+          "value": "MatheMagics/Number Theory"
+        },
+        {
+          "source": "path",
+          "operator": "startsWith",
+          "value": "MatheMagics/Number Theory/"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-hash",
+      "color": "#C45917"
+    },
+    {
+      "id": "mOper",
+      "name": "MatheMagics · Operations research",
+      "match": "any",
+      "conditions": [
+        {
+          "source": "path",
+          "operator": "is",
+          "value": "MatheMagics/Operations research"
+        },
+        {
+          "source": "path",
+          "operator": "startsWith",
+          "value": "MatheMagics/Operations research/"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-route",
+      "color": "#00846B"
+    },
+    {
+      "id": "mProb",
+      "name": "MatheMagics · Probability & Statistics",
+      "match": "any",
+      "conditions": [
+        {
+          "source": "path",
+          "operator": "is",
+          "value": "MatheMagics/Probability & Statistics"
+        },
+        {
+          "source": "path",
+          "operator": "startsWith",
+          "value": "MatheMagics/Probability & Statistics/"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-dice-5",
+      "color": "#A37600"
+    },
+    {
+      "id": "mReal",
+      "name": "MatheMagics · Real Analysis",
+      "match": "any",
+      "conditions": [
+        {
+          "source": "path",
+          "operator": "is",
+          "value": "MatheMagics/Real Analysis"
+        },
+        {
+          "source": "path",
+          "operator": "startsWith",
+          "value": "MatheMagics/Real Analysis/"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-chart-spline",
+      "color": "#2775CC"
+    },
     {
       "id": "w6RoM",
       "name": "1",

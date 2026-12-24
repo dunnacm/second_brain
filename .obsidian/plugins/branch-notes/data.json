@@ -1,49 +1,54 @@
 {
-  "root": "MatheMagics/μαθηματικά.md",
-  "expanded": [
-    [
-      "MatheMagics/μαθηματικά.md",
-      3
+  "schema": 2,
+  "last": {
+    "version": 2,
+    "root": "Linguistics/LINGUISTICS.md",
+    "mode": "map",
+    "order": "source",
+    "layout": "top",
+    "font": 15,
+    "aliases": false,
+    "math": true,
+    "previews": true,
+    "mini": true,
+    "siblings": false,
+    "warnings": true,
+    "expanded": [
+      [
+        "Linguistics/LINGUISTICS.md",
+        2
+      ],
+      [
+        "Linguistics/LINGUISTICS.md\u001f2Linguistics/Categories/Categories.md",
+        2
+      ],
+      [
+        "Linguistics/LINGUISTICS.md\u001f2Linguistics/Categories/Categories.md\u001f2Linguistics/Categories/Space & Movement/Space & Movement.md\u001f2Linguistics/Categories/Space & Movement/Movement.md",
+        2
+      ],
+      [
+        "Linguistics/LINGUISTICS.md\u001f2Linguistics/Categories/Categories.md\u001f2Linguistics/Categories/Change/Change.md\u001f2Linguistics/Categories/Change/Magnitude of change.md",
+        2
+      ],
+      [
+        "Linguistics/LINGUISTICS.md\u001f2Linguistics/Categories/Categories.md\u001f2Linguistics/Categories/Change/Change.md\u001f2Linguistics/Categories/Change/Pattern over time.md",
+        2
+      ],
+      [
+        "Linguistics/LINGUISTICS.md\u001f2Linguistics/Categories/Categories.md\u001f2Linguistics/Categories/Time/Time.md",
+        2
+      ]
     ],
-    [
-      "MatheMagics/Real Analysis/Elementary functions (1D)/Absolute value/Elementary functions.md",
-      2
-    ],
-    [
-      "MatheMagics/Logic & Set Theory/LOGIC.md",
-      2
-    ],
-    [
-      "MatheMagics/Logic & Set Theory/Constituent parts (Logic).md",
-      2
-    ],
-    [
-      "MatheMagics/Logic & Set Theory/(Syntactics) or (Syntax).md",
-      2
-    ],
-    [
-      "MatheMagics/Logic & Set Theory/Constituent parts (syntax).md",
-      2
-    ],
-    [
-      "MatheMagics/Logic & Set Theory/Syntactic reasoning.md",
-      2
-    ],
-    [
-      "MatheMagics/Logic & Set Theory/Syntactic validity.md",
-      2
-    ],
-    [
-      "MatheMagics/Logic & Set Theory/Inputs (syntactic validity).md",
-      2
-    ],
-    [
-      "MatheMagics/Logic & Set Theory/Output (syntactic validity).md",
-      2
-    ],
-    [
-      "MatheMagics/Logic & Set Theory/Replacement.md",
-      2
-    ]
-  ]
+    "hidden": [],
+    "positions": [],
+    "pinned": [],
+    "selected": [],
+    "camera": {
+      "x": -294.4999999999999,
+      "y": 522.6048739356286,
+      "scale": 0.6677829872739448
+    }
+  },
+  "named": [],
+  "labels": []
 }
