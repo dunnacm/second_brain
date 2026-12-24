@@ -165,6 +165,15 @@ If moving to another machine or a genuinely different repository, establish the 
 
 ## Latest session record
 
+### 2026-12-23 · Vault reorganization and Obsidian 1.16.2
+
+Local `main` advanced to GitHub commit `f79b445` after all five New Juggl 1.5.0 files matched the local copies byte for byte.
+
+- `f41f68d` records the mathematics reorganization, the current Linguistics notes and 366 linked illustrations. The previous Linguistics files and review Canvas remain available in `f79b445`.
+- `4461380` records the Iconic and Manual Sorting compatibility fixes, folder settings, saved New Juggl view and cleared K-Plex history. After an update to either sidebar plugin, check the main folder order and colors again.
+
+Both commits were pushed to `origin/main`. GitHub, local `main` and `origin/main` matched at `44613802609eddab08083ee9975b7f296f8784cc`. The working tree was clean before this log entry.
+
 ### 2026-12-14 · Vault cleanup and New Juggl
 
 Pushed the reviewed vault changes to `origin/main` in commit `a30e37e5c10cf58d561ee6228a4103e5f4e1a78f`. GitHub’s live branch, local `main` and `origin/main` matched after the upload. The working tree was clean.
