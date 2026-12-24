@@ -165,6 +165,14 @@ If moving to another machine or a genuinely different repository, establish the 
 
 ## Latest session record
 
+### 2026-12-23 · New Juggl 1.5.1
+
+Published [New Juggl 1.5.1](https://github.com/dunnacm/second_brain/commit/bdf81f8cc21cf583eb9cb5e914747666962d3738) with the five note-menu destinations. Obsidian 1.16.2 loaded the new version. All 61 regression checks passed against the extracted package.
+
+The [install ZIP](https://github.com/dunnacm/second_brain/raw/bdf81f8cc21cf583eb9cb5e914747666962d3738/Branch-Notes-1.5.1.zip) contains only `branch-notes/main.js`, `branch-notes/manifest.json` and `branch-notes/styles.css`. Each file matched the installed copy.
+
+Commit `8d91f0b` saved the K-Plex navigation state separately. After the push, local `main`, `origin/main` and the live GitHub branch matched at `8d91f0b44590922060a32f95106f29281eefcfad`. All 1,634 Git-managed files matched before this entry.
+
 ### 2026-12-23 · Vault reorganization and Obsidian 1.16.2
 
 Local `main` advanced to GitHub commit `f79b445` after all five New Juggl 1.5.0 files matched the local copies byte for byte.
